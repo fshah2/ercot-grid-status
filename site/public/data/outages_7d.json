@@ -1,161 +1,17 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "updatedAt": "2026-12-09T01:38:01.378Z",
+    "updatedAt": "2026-12-09T13:39:04.393Z",
     "windowDays": 7,
     "source": "ERCOT Public Data API",
     "endpoint": "/np3-233-cd/hourly_res_outage_cap",
     "queryUsed": {
-      "postedDatetimeFrom": "2026-12-01T19:38:01",
-      "postedDatetimeTo": "2026-12-08T19:38:01"
+      "postedDatetimeFrom": "2026-12-02T07:39:04",
+      "postedDatetimeTo": "2026-12-09T07:39:04"
     },
     "notes": "Outages are aggregated from NP3-233-CD by load zone and split into Total, IRR, and New Equipment capability outages. For each hour the most recent posting wins. `points` are past hours plus the hour in progress; `upcomingPoints` are ERCOT's scheduled outlook for future hours."
   },
   "points": [
-    {
-      "ts": "2026-12-02T02:00:00.000Z",
-      "totalResourceMW": 20689,
-      "totalIRRMW": 8053,
-      "totalNewEquipResourceMW": 3945,
-      "zones": {
-        "south": 6512,
-        "north": 4785,
-        "west": 1617,
-        "houston": 7775
-      }
-    },
-    {
-      "ts": "2026-12-02T03:00:00.000Z",
-      "totalResourceMW": 20735,
-      "totalIRRMW": 8180,
-      "totalNewEquipResourceMW": 3945,
-      "zones": {
-        "south": 6513,
-        "north": 4785,
-        "west": 1662,
-        "houston": 7775
-      }
-    },
-    {
-      "ts": "2026-12-02T04:00:00.000Z",
-      "totalResourceMW": 20879,
-      "totalIRRMW": 8040,
-      "totalNewEquipResourceMW": 3945,
-      "zones": {
-        "south": 6513,
-        "north": 4788,
-        "west": 1743,
-        "houston": 7835
-      }
-    },
-    {
-      "ts": "2026-12-02T05:00:00.000Z",
-      "totalResourceMW": 20972,
-      "totalIRRMW": 8040,
-      "totalNewEquipResourceMW": 3945,
-      "zones": {
-        "south": 6513,
-        "north": 4826,
-        "west": 1798,
-        "houston": 7835
-      }
-    },
-    {
-      "ts": "2026-12-02T06:00:00.000Z",
-      "totalResourceMW": 19738,
-      "totalIRRMW": 5304,
-      "totalNewEquipResourceMW": 3945,
-      "zones": {
-        "south": 6080,
-        "north": 4468,
-        "west": 1743,
-        "houston": 7447
-      }
-    },
-    {
-      "ts": "2026-12-02T07:00:00.000Z",
-      "totalResourceMW": 22112,
-      "totalIRRMW": 5281,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 5473,
-        "west": 1743,
-        "houston": 8498
-      }
-    },
-    {
-      "ts": "2026-12-02T08:00:00.000Z",
-      "totalResourceMW": 22921,
-      "totalIRRMW": 5278,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6288,
-        "west": 1737,
-        "houston": 8498
-      }
-    },
-    {
-      "ts": "2026-12-02T09:00:00.000Z",
-      "totalResourceMW": 22921,
-      "totalIRRMW": 5278,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6288,
-        "west": 1737,
-        "houston": 8498
-      }
-    },
-    {
-      "ts": "2026-12-02T10:00:00.000Z",
-      "totalResourceMW": 22921,
-      "totalIRRMW": 5278,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6288,
-        "west": 1737,
-        "houston": 8498
-      }
-    },
-    {
-      "ts": "2026-12-02T11:00:00.000Z",
-      "totalResourceMW": 23003,
-      "totalIRRMW": 5300,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6294,
-        "west": 1743,
-        "houston": 8568
-      }
-    },
-    {
-      "ts": "2026-12-02T12:00:00.000Z",
-      "totalResourceMW": 23006,
-      "totalIRRMW": 5300,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6297,
-        "west": 1743,
-        "houston": 8568
-      }
-    },
-    {
-      "ts": "2026-12-02T13:00:00.000Z",
-      "totalResourceMW": 23006,
-      "totalIRRMW": 5300,
-      "totalNewEquipResourceMW": 5412,
-      "zones": {
-        "south": 6398,
-        "north": 6297,
-        "west": 1743,
-        "houston": 8568
-      }
-    },
     {
       "ts": "2026-12-02T14:00:00.000Z",
       "totalResourceMW": 23105,
@@ -1791,7 +1647,7 @@
     {
       "ts": "2026-12-08T06:00:00.000Z",
       "totalResourceMW": 21867,
-      "totalIRRMW": 9831,
+      "totalIRRMW": 9743,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5737,
@@ -1803,7 +1659,7 @@
     {
       "ts": "2026-12-08T07:00:00.000Z",
       "totalResourceMW": 22117,
-      "totalIRRMW": 9831,
+      "totalIRRMW": 9743,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1815,7 +1671,7 @@
     {
       "ts": "2026-12-08T08:00:00.000Z",
       "totalResourceMW": 21470,
-      "totalIRRMW": 9831,
+      "totalIRRMW": 9743,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1827,7 +1683,7 @@
     {
       "ts": "2026-12-08T09:00:00.000Z",
       "totalResourceMW": 21476,
-      "totalIRRMW": 9848,
+      "totalIRRMW": 9760,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1839,7 +1695,7 @@
     {
       "ts": "2026-12-08T10:00:00.000Z",
       "totalResourceMW": 21571,
-      "totalIRRMW": 9848,
+      "totalIRRMW": 9760,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1851,7 +1707,7 @@
     {
       "ts": "2026-12-08T11:00:00.000Z",
       "totalResourceMW": 21527,
-      "totalIRRMW": 9882,
+      "totalIRRMW": 9794,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1863,7 +1719,7 @@
     {
       "ts": "2026-12-08T12:00:00.000Z",
       "totalResourceMW": 21537,
-      "totalIRRMW": 9880,
+      "totalIRRMW": 9792,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1875,7 +1731,7 @@
     {
       "ts": "2026-12-08T13:00:00.000Z",
       "totalResourceMW": 21737,
-      "totalIRRMW": 9880,
+      "totalIRRMW": 9792,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1887,7 +1743,7 @@
     {
       "ts": "2026-12-08T14:00:00.000Z",
       "totalResourceMW": 21808,
-      "totalIRRMW": 9916,
+      "totalIRRMW": 9828,
       "totalNewEquipResourceMW": 5339,
       "zones": {
         "south": 5741,
@@ -1899,7 +1755,7 @@
     {
       "ts": "2026-12-08T15:00:00.000Z",
       "totalResourceMW": 21818,
-      "totalIRRMW": 9941,
+      "totalIRRMW": 9853,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5751,
@@ -1911,7 +1767,7 @@
     {
       "ts": "2026-12-08T16:00:00.000Z",
       "totalResourceMW": 21772,
-      "totalIRRMW": 9969,
+      "totalIRRMW": 9881,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5751,
@@ -1923,7 +1779,7 @@
     {
       "ts": "2026-12-08T17:00:00.000Z",
       "totalResourceMW": 22127,
-      "totalIRRMW": 10265,
+      "totalIRRMW": 10177,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5886,
@@ -1935,7 +1791,7 @@
     {
       "ts": "2026-12-08T18:00:00.000Z",
       "totalResourceMW": 21866,
-      "totalIRRMW": 10235,
+      "totalIRRMW": 10147,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5889,
@@ -1947,7 +1803,7 @@
     {
       "ts": "2026-12-08T19:00:00.000Z",
       "totalResourceMW": 21584,
-      "totalIRRMW": 10278,
+      "totalIRRMW": 10190,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5837,
@@ -1959,7 +1815,7 @@
     {
       "ts": "2026-12-08T20:00:00.000Z",
       "totalResourceMW": 21514,
-      "totalIRRMW": 10278,
+      "totalIRRMW": 10251,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5837,
@@ -1971,7 +1827,7 @@
     {
       "ts": "2026-12-08T21:00:00.000Z",
       "totalResourceMW": 21320,
-      "totalIRRMW": 10266,
+      "totalIRRMW": 10309,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5783,
@@ -1983,7 +1839,7 @@
     {
       "ts": "2026-12-08T22:00:00.000Z",
       "totalResourceMW": 21184,
-      "totalIRRMW": 9999,
+      "totalIRRMW": 10042,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5783,
@@ -1995,7 +1851,7 @@
     {
       "ts": "2026-12-08T23:00:00.000Z",
       "totalResourceMW": 20653,
-      "totalIRRMW": 9995,
+      "totalIRRMW": 10038,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5783,
@@ -2006,23 +1862,23 @@
     },
     {
       "ts": "2026-12-09T00:00:00.000Z",
-      "totalResourceMW": 20967,
-      "totalIRRMW": 10852,
+      "totalResourceMW": 20787,
+      "totalIRRMW": 10895,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 6005,
+        "south": 5904,
         "north": 5864,
-        "west": 1724,
+        "west": 1645,
         "houston": 7374
       }
     },
     {
       "ts": "2026-12-09T01:00:00.000Z",
-      "totalResourceMW": 20897,
-      "totalIRRMW": 12440,
+      "totalResourceMW": 20796,
+      "totalIRRMW": 12383,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 6085,
+        "south": 5984,
         "north": 5864,
         "west": 1623,
         "houston": 7325
@@ -2030,2068 +1886,2356 @@
     },
     {
       "ts": "2026-12-09T02:00:00.000Z",
-      "totalResourceMW": 20897,
-      "totalIRRMW": 12531,
+      "totalResourceMW": 20765,
+      "totalIRRMW": 12193,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 6085,
-        "north": 5864,
+        "south": 5984,
+        "north": 5833,
         "west": 1623,
         "houston": 7325
       }
-    }
-  ],
-  "upcomingPoints": [
+    },
     {
       "ts": "2026-12-09T03:00:00.000Z",
-      "totalResourceMW": 20695,
-      "totalIRRMW": 12524,
+      "totalResourceMW": 20875,
+      "totalIRRMW": 12292,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5883,
-        "north": 5864,
-        "west": 1623,
-        "houston": 7325
+        "south": 5868,
+        "north": 5833,
+        "west": 1702,
+        "houston": 7472
       }
     },
     {
       "ts": "2026-12-09T04:00:00.000Z",
-      "totalResourceMW": 20695,
-      "totalIRRMW": 12524,
+      "totalResourceMW": 20875,
+      "totalIRRMW": 12292,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5883,
-        "north": 5864,
-        "west": 1623,
-        "houston": 7325
+        "south": 5868,
+        "north": 5833,
+        "west": 1702,
+        "houston": 7472
       }
     },
     {
       "ts": "2026-12-09T05:00:00.000Z",
-      "totalResourceMW": 20695,
-      "totalIRRMW": 12524,
+      "totalResourceMW": 20875,
+      "totalIRRMW": 12292,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5883,
-        "north": 5864,
-        "west": 1623,
-        "houston": 7325
+        "south": 5868,
+        "north": 5833,
+        "west": 1702,
+        "houston": 7472
       }
     },
     {
       "ts": "2026-12-09T06:00:00.000Z",
-      "totalResourceMW": 20216,
-      "totalIRRMW": 12283,
+      "totalResourceMW": 20106,
+      "totalIRRMW": 10389,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5748,
-        "north": 5667,
+        "south": 5788,
+        "north": 5717,
         "west": 1623,
-        "houston": 7178
+        "houston": 6978
       }
     },
     {
       "ts": "2026-12-09T07:00:00.000Z",
-      "totalResourceMW": 20363,
-      "totalIRRMW": 12283,
+      "totalResourceMW": 20253,
+      "totalIRRMW": 10389,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5748,
-        "north": 5667,
-        "west": 1623,
-        "houston": 7325
-      }
-    },
-    {
-      "ts": "2026-12-09T08:00:00.000Z",
-      "totalResourceMW": 20363,
-      "totalIRRMW": 12283,
-      "totalNewEquipResourceMW": 5189,
-      "zones": {
-        "south": 5748,
-        "north": 5667,
-        "west": 1623,
-        "houston": 7325
-      }
-    },
-    {
-      "ts": "2026-12-09T09:00:00.000Z",
-      "totalResourceMW": 20363,
-      "totalIRRMW": 12254,
-      "totalNewEquipResourceMW": 5189,
-      "zones": {
-        "south": 5748,
-        "north": 5667,
-        "west": 1623,
-        "houston": 7325
-      }
-    },
-    {
-      "ts": "2026-12-09T10:00:00.000Z",
-      "totalResourceMW": 20363,
-      "totalIRRMW": 11955,
-      "totalNewEquipResourceMW": 5189,
-      "zones": {
-        "south": 5748,
-        "north": 5667,
-        "west": 1623,
-        "houston": 7325
-      }
-    },
-    {
-      "ts": "2026-12-09T11:00:00.000Z",
-      "totalResourceMW": 20163,
-      "totalIRRMW": 11955,
-      "totalNewEquipResourceMW": 5189,
-      "zones": {
-        "south": 5748,
-        "north": 5667,
+        "south": 5788,
+        "north": 5717,
         "west": 1623,
         "houston": 7125
       }
     },
     {
-      "ts": "2026-12-09T12:00:00.000Z",
-      "totalResourceMW": 20369,
-      "totalIRRMW": 11964,
+      "ts": "2026-12-09T08:00:00.000Z",
+      "totalResourceMW": 20256,
+      "totalIRRMW": 10328,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5748,
-        "north": 5667,
+        "south": 5788,
+        "north": 5720,
         "west": 1623,
-        "houston": 7331
+        "houston": 7125
+      }
+    },
+    {
+      "ts": "2026-12-09T09:00:00.000Z",
+      "totalResourceMW": 20256,
+      "totalIRRMW": 10328,
+      "totalNewEquipResourceMW": 5189,
+      "zones": {
+        "south": 5788,
+        "north": 5720,
+        "west": 1623,
+        "houston": 7125
+      }
+    },
+    {
+      "ts": "2026-12-09T10:00:00.000Z",
+      "totalResourceMW": 20256,
+      "totalIRRMW": 10414,
+      "totalNewEquipResourceMW": 5189,
+      "zones": {
+        "south": 5788,
+        "north": 5720,
+        "west": 1623,
+        "houston": 7125
+      }
+    },
+    {
+      "ts": "2026-12-09T11:00:00.000Z",
+      "totalResourceMW": 20260,
+      "totalIRRMW": 10383,
+      "totalNewEquipResourceMW": 5189,
+      "zones": {
+        "south": 5788,
+        "north": 5720,
+        "west": 1627,
+        "houston": 7125
+      }
+    },
+    {
+      "ts": "2026-12-09T12:00:00.000Z",
+      "totalResourceMW": 20460,
+      "totalIRRMW": 10733,
+      "totalNewEquipResourceMW": 5189,
+      "zones": {
+        "south": 5788,
+        "north": 5720,
+        "west": 1627,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-09T13:00:00.000Z",
-      "totalResourceMW": 20669,
-      "totalIRRMW": 11149,
+      "totalResourceMW": 20760,
+      "totalIRRMW": 10733,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5748,
-        "north": 5667,
-        "west": 1923,
-        "houston": 7331
+        "south": 5788,
+        "north": 5720,
+        "west": 1927,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-09T14:00:00.000Z",
-      "totalResourceMW": 20595,
-      "totalIRRMW": 10024,
+      "totalResourceMW": 20665,
+      "totalIRRMW": 10733,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5668,
-        "north": 5667,
-        "west": 1923,
-        "houston": 7337
+        "south": 5687,
+        "north": 5720,
+        "west": 1927,
+        "houston": 7331
       }
-    },
+    }
+  ],
+  "upcomingPoints": [
     {
       "ts": "2026-12-09T15:00:00.000Z",
-      "totalResourceMW": 21773,
-      "totalIRRMW": 9994,
+      "totalResourceMW": 21798,
+      "totalIRRMW": 10362,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5888,
-        "north": 6534,
-        "west": 2014,
-        "houston": 7337
+        "south": 5907,
+        "north": 6542,
+        "west": 2018,
+        "houston": 7331
       }
     },
     {
       "ts": "2026-12-09T16:00:00.000Z",
-      "totalResourceMW": 21703,
-      "totalIRRMW": 9994,
+      "totalResourceMW": 21868,
+      "totalIRRMW": 10362,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 5888,
-        "north": 6534,
-        "west": 1944,
-        "houston": 7337
+        "south": 5907,
+        "north": 6542,
+        "west": 2088,
+        "houston": 7331
       }
     },
     {
       "ts": "2026-12-09T17:00:00.000Z",
-      "totalResourceMW": 22003,
-      "totalIRRMW": 9979,
+      "totalResourceMW": 22168,
+      "totalIRRMW": 10347,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 6257,
-        "north": 6534,
-        "west": 1875,
-        "houston": 7337
+        "south": 6276,
+        "north": 6542,
+        "west": 2019,
+        "houston": 7331
       }
     },
     {
       "ts": "2026-12-09T18:00:00.000Z",
-      "totalResourceMW": 21788,
-      "totalIRRMW": 9979,
+      "totalResourceMW": 21953,
+      "totalIRRMW": 10347,
       "totalNewEquipResourceMW": 5189,
       "zones": {
-        "south": 6257,
-        "north": 6319,
-        "west": 1875,
-        "houston": 7337
+        "south": 6276,
+        "north": 6327,
+        "west": 2019,
+        "houston": 7331
       }
     },
     {
       "ts": "2026-12-09T19:00:00.000Z",
-      "totalResourceMW": 21683,
-      "totalIRRMW": 9979,
+      "totalResourceMW": 21829,
+      "totalIRRMW": 10347,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 6239,
-        "north": 6232,
-        "west": 1875,
-        "houston": 7337
+        "north": 6240,
+        "west": 2019,
+        "houston": 7331
       }
     },
     {
       "ts": "2026-12-09T20:00:00.000Z",
-      "totalResourceMW": 21677,
-      "totalIRRMW": 9979,
+      "totalResourceMW": 21823,
+      "totalIRRMW": 10347,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 6239,
-        "north": 6232,
-        "west": 1875,
-        "houston": 7331
+        "north": 6240,
+        "west": 2019,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-09T21:00:00.000Z",
-      "totalResourceMW": 21677,
-      "totalIRRMW": 9959,
+      "totalResourceMW": 21823,
+      "totalIRRMW": 10327,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 6239,
-        "north": 6232,
-        "west": 1875,
-        "houston": 7331
+        "north": 6240,
+        "west": 2019,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-09T22:00:00.000Z",
-      "totalResourceMW": 21655,
-      "totalIRRMW": 9959,
+      "totalResourceMW": 21801,
+      "totalIRRMW": 10327,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 6239,
-        "north": 6232,
-        "west": 1853,
-        "houston": 7331
+        "north": 6240,
+        "west": 1997,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-09T23:00:00.000Z",
-      "totalResourceMW": 21617,
-      "totalIRRMW": 9959,
+      "totalResourceMW": 21763,
+      "totalIRRMW": 10327,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 6239,
-        "north": 6194,
-        "west": 1853,
-        "houston": 7331
+        "north": 6202,
+        "west": 1997,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-10T00:00:00.000Z",
-      "totalResourceMW": 20786,
-      "totalIRRMW": 10279,
+      "totalResourceMW": 20897,
+      "totalIRRMW": 10647,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5790,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7331
+        "north": 6155,
+        "west": 1627,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-10T01:00:00.000Z",
-      "totalResourceMW": 20767,
-      "totalIRRMW": 11675,
+      "totalResourceMW": 20878,
+      "totalIRRMW": 12007,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5771,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7331
+        "north": 6155,
+        "west": 1627,
+        "houston": 7325
       }
     },
     {
       "ts": "2026-12-10T02:00:00.000Z",
-      "totalResourceMW": 20721,
-      "totalIRRMW": 11749,
+      "totalResourceMW": 20832,
+      "totalIRRMW": 12081,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5771,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7285
+        "north": 6155,
+        "west": 1627,
+        "houston": 7279
       }
     },
     {
       "ts": "2026-12-10T03:00:00.000Z",
-      "totalResourceMW": 20519,
-      "totalIRRMW": 11749,
+      "totalResourceMW": 20595,
+      "totalIRRMW": 12081,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5569,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7285
+        "north": 6120,
+        "west": 1627,
+        "houston": 7279
       }
     },
     {
       "ts": "2026-12-10T04:00:00.000Z",
-      "totalResourceMW": 20519,
-      "totalIRRMW": 11719,
+      "totalResourceMW": 20595,
+      "totalIRRMW": 12051,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5569,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7285
+        "north": 6120,
+        "west": 1627,
+        "houston": 7279
       }
     },
     {
       "ts": "2026-12-10T05:00:00.000Z",
-      "totalResourceMW": 20519,
-      "totalIRRMW": 11719,
+      "totalResourceMW": 20595,
+      "totalIRRMW": 12051,
       "totalNewEquipResourceMW": 5189,
       "zones": {
         "south": 5569,
-        "north": 6112,
-        "west": 1553,
-        "houston": 7285
+        "north": 6120,
+        "west": 1627,
+        "houston": 7279
       }
     },
     {
       "ts": "2026-12-10T06:00:00.000Z",
-      "totalResourceMW": 17757,
-      "totalIRRMW": 11693,
+      "totalResourceMW": 17762,
+      "totalIRRMW": 11939,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4697,
-        "north": 5312,
+        "north": 5317,
         "west": 785,
         "houston": 6963
       }
     },
     {
       "ts": "2026-12-10T07:00:00.000Z",
-      "totalResourceMW": 18511,
-      "totalIRRMW": 11649,
+      "totalResourceMW": 18516,
+      "totalIRRMW": 11895,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7116
       }
     },
     {
       "ts": "2026-12-10T08:00:00.000Z",
-      "totalResourceMW": 18511,
-      "totalIRRMW": 11649,
+      "totalResourceMW": 18516,
+      "totalIRRMW": 11895,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7116
       }
     },
     {
       "ts": "2026-12-10T09:00:00.000Z",
-      "totalResourceMW": 18511,
-      "totalIRRMW": 11649,
+      "totalResourceMW": 18516,
+      "totalIRRMW": 11895,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7116
       }
     },
     {
       "ts": "2026-12-10T10:00:00.000Z",
-      "totalResourceMW": 18511,
-      "totalIRRMW": 11370,
+      "totalResourceMW": 18516,
+      "totalIRRMW": 11616,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7116
       }
     },
     {
       "ts": "2026-12-10T11:00:00.000Z",
-      "totalResourceMW": 18511,
-      "totalIRRMW": 11370,
+      "totalResourceMW": 18516,
+      "totalIRRMW": 11616,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7116
       }
     },
     {
       "ts": "2026-12-10T12:00:00.000Z",
-      "totalResourceMW": 18661,
-      "totalIRRMW": 11029,
+      "totalResourceMW": 18666,
+      "totalIRRMW": 11275,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7266
       }
     },
     {
       "ts": "2026-12-10T13:00:00.000Z",
-      "totalResourceMW": 18971,
-      "totalIRRMW": 9942,
+      "totalResourceMW": 18976,
+      "totalIRRMW": 10188,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1696,
         "houston": 7276
       }
     },
     {
       "ts": "2026-12-10T14:00:00.000Z",
-      "totalResourceMW": 19186,
-      "totalIRRMW": 9510,
+      "totalResourceMW": 19191,
+      "totalIRRMW": 9756,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4687,
-        "north": 5312,
+        "north": 5317,
         "west": 1696,
         "houston": 7491
       }
     },
     {
       "ts": "2026-12-10T15:00:00.000Z",
-      "totalResourceMW": 19552,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19557,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1765,
         "houston": 7491
       }
     },
     {
       "ts": "2026-12-10T16:00:00.000Z",
-      "totalResourceMW": 19552,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19557,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1765,
         "houston": 7491
       }
     },
     {
       "ts": "2026-12-10T17:00:00.000Z",
-      "totalResourceMW": 19483,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19488,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7491
       }
     },
     {
       "ts": "2026-12-10T18:00:00.000Z",
-      "totalResourceMW": 19507,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19512,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7515
       }
     },
     {
       "ts": "2026-12-10T19:00:00.000Z",
-      "totalResourceMW": 19507,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19512,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7515
       }
     },
     {
       "ts": "2026-12-10T20:00:00.000Z",
-      "totalResourceMW": 19507,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19512,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7515
       }
     },
     {
       "ts": "2026-12-10T21:00:00.000Z",
-      "totalResourceMW": 19507,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19512,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7515
       }
     },
     {
       "ts": "2026-12-10T22:00:00.000Z",
-      "totalResourceMW": 19507,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19512,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7515
       }
     },
     {
       "ts": "2026-12-10T23:00:00.000Z",
-      "totalResourceMW": 19118,
-      "totalIRRMW": 9640,
+      "totalResourceMW": 19123,
+      "totalIRRMW": 9886,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4937,
-        "north": 5359,
+        "north": 5364,
         "west": 1696,
         "houston": 7126
       }
     },
     {
       "ts": "2026-12-11T00:00:00.000Z",
-      "totalResourceMW": 18525,
-      "totalIRRMW": 9720,
+      "totalResourceMW": 18530,
+      "totalIRRMW": 9966,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4697,
-        "north": 5312,
+        "north": 5317,
         "west": 1396,
         "houston": 7120
       }
     },
     {
       "ts": "2026-12-11T01:00:00.000Z",
-      "totalResourceMW": 18305,
-      "totalIRRMW": 10629,
+      "totalResourceMW": 18310,
+      "totalIRRMW": 10875,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4649,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 7096
       }
     },
     {
       "ts": "2026-12-11T02:00:00.000Z",
-      "totalResourceMW": 18155,
-      "totalIRRMW": 10878,
+      "totalResourceMW": 18160,
+      "totalIRRMW": 11124,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4649,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6946
       }
     },
     {
       "ts": "2026-12-11T03:00:00.000Z",
-      "totalResourceMW": 18155,
-      "totalIRRMW": 10854,
+      "totalResourceMW": 18160,
+      "totalIRRMW": 11100,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4649,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6946
       }
     },
     {
       "ts": "2026-12-11T04:00:00.000Z",
-      "totalResourceMW": 17786,
-      "totalIRRMW": 10854,
+      "totalResourceMW": 17791,
+      "totalIRRMW": 11100,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4280,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6946
       }
     },
     {
       "ts": "2026-12-11T05:00:00.000Z",
-      "totalResourceMW": 17786,
-      "totalIRRMW": 10854,
+      "totalResourceMW": 17791,
+      "totalIRRMW": 11100,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4280,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6946
       }
     },
     {
       "ts": "2026-12-11T06:00:00.000Z",
-      "totalResourceMW": 17388,
-      "totalIRRMW": 10734,
+      "totalResourceMW": 17393,
+      "totalIRRMW": 10980,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4144,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6684
       }
     },
     {
       "ts": "2026-12-11T07:00:00.000Z",
-      "totalResourceMW": 18140,
-      "totalIRRMW": 10719,
+      "totalResourceMW": 18145,
+      "totalIRRMW": 10965,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4749,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6831
       }
     },
     {
       "ts": "2026-12-11T08:00:00.000Z",
-      "totalResourceMW": 18140,
-      "totalIRRMW": 10473,
+      "totalResourceMW": 18145,
+      "totalIRRMW": 10719,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4749,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6831
       }
     },
     {
       "ts": "2026-12-11T09:00:00.000Z",
-      "totalResourceMW": 18140,
-      "totalIRRMW": 10473,
+      "totalResourceMW": 18145,
+      "totalIRRMW": 10719,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4749,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6831
       }
     },
     {
       "ts": "2026-12-11T10:00:00.000Z",
-      "totalResourceMW": 18140,
-      "totalIRRMW": 10354,
+      "totalResourceMW": 18145,
+      "totalIRRMW": 10580,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4749,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6831
       }
     },
     {
       "ts": "2026-12-11T11:00:00.000Z",
-      "totalResourceMW": 18140,
-      "totalIRRMW": 10354,
+      "totalResourceMW": 18145,
+      "totalIRRMW": 10580,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4749,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 6831
       }
     },
     {
       "ts": "2026-12-11T12:00:00.000Z",
-      "totalResourceMW": 18718,
-      "totalIRRMW": 9773,
+      "totalResourceMW": 18723,
+      "totalIRRMW": 9999,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5127,
-        "north": 5164,
+        "north": 5169,
         "west": 1396,
         "houston": 7031
       }
     },
     {
       "ts": "2026-12-11T13:00:00.000Z",
-      "totalResourceMW": 19018,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19023,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5127,
-        "north": 5164,
+        "north": 5169,
         "west": 1696,
         "houston": 7031
       }
     },
     {
       "ts": "2026-12-11T14:00:00.000Z",
-      "totalResourceMW": 19018,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19023,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5127,
-        "north": 5164,
+        "north": 5169,
         "west": 1696,
         "houston": 7031
       }
     },
     {
       "ts": "2026-12-11T15:00:00.000Z",
-      "totalResourceMW": 19336,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19341,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5329,
-        "north": 5211,
+        "north": 5216,
         "west": 1765,
         "houston": 7031
       }
     },
     {
       "ts": "2026-12-11T16:00:00.000Z",
-      "totalResourceMW": 19495,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19500,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5314,
-        "north": 5388,
+        "north": 5393,
         "west": 1765,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T17:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T18:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T19:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T20:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T21:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9410,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9636,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T22:00:00.000Z",
-      "totalResourceMW": 19271,
-      "totalIRRMW": 9122,
+      "totalResourceMW": 19276,
+      "totalIRRMW": 9348,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5208,
+        "north": 5213,
         "west": 1696,
         "houston": 7028
       }
     },
     {
       "ts": "2026-12-11T23:00:00.000Z",
-      "totalResourceMW": 19257,
-      "totalIRRMW": 8728,
+      "totalResourceMW": 19262,
+      "totalIRRMW": 8954,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 5339,
-        "north": 5205,
+        "north": 5210,
         "west": 1696,
         "houston": 7017
       }
     },
     {
       "ts": "2026-12-12T00:00:00.000Z",
-      "totalResourceMW": 18330,
-      "totalIRRMW": 8699,
+      "totalResourceMW": 18335,
+      "totalIRRMW": 8925,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4759,
-        "north": 5158,
+        "north": 5163,
         "west": 1396,
         "houston": 7017
       }
     },
     {
       "ts": "2026-12-12T01:00:00.000Z",
-      "totalResourceMW": 17148,
-      "totalIRRMW": 5458,
+      "totalResourceMW": 17153,
+      "totalIRRMW": 5684,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4653,
-        "north": 4712,
+        "north": 4717,
         "west": 1066,
         "houston": 6717
       }
     },
     {
       "ts": "2026-12-12T02:00:00.000Z",
-      "totalResourceMW": 16998,
-      "totalIRRMW": 5482,
+      "totalResourceMW": 17003,
+      "totalIRRMW": 5708,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4653,
-        "north": 4712,
+        "north": 4717,
         "west": 1066,
         "houston": 6567
       }
     },
     {
       "ts": "2026-12-12T03:00:00.000Z",
-      "totalResourceMW": 16998,
-      "totalIRRMW": 5414,
+      "totalResourceMW": 17003,
+      "totalIRRMW": 5640,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4653,
-        "north": 4712,
+        "north": 4717,
         "west": 1066,
         "houston": 6567
       }
     },
     {
       "ts": "2026-12-12T04:00:00.000Z",
-      "totalResourceMW": 16998,
-      "totalIRRMW": 5414,
+      "totalResourceMW": 17003,
+      "totalIRRMW": 5640,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4653,
-        "north": 4712,
+        "north": 4717,
         "west": 1066,
         "houston": 6567
       }
     },
     {
       "ts": "2026-12-12T05:00:00.000Z",
-      "totalResourceMW": 16998,
-      "totalIRRMW": 5414,
+      "totalResourceMW": 17003,
+      "totalIRRMW": 5640,
       "totalNewEquipResourceMW": 5039,
       "zones": {
         "south": 4653,
-        "north": 4712,
+        "north": 4717,
         "west": 1066,
         "houston": 6567
       }
     },
     {
       "ts": "2026-12-12T06:00:00.000Z",
-      "totalResourceMW": 16186,
-      "totalIRRMW": 5273,
+      "totalResourceMW": 16191,
+      "totalIRRMW": 5471,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4332,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6206
       }
     },
     {
       "ts": "2026-12-12T07:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 5273,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 5471,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T08:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 5273,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 5471,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T09:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 5273,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 5471,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T10:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 4994,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 5192,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T11:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 4994,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 5192,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T12:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 4413,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 4611,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T13:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 4260,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 4458,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T14:00:00.000Z",
-      "totalResourceMW": 16576,
-      "totalIRRMW": 4260,
+      "totalResourceMW": 16581,
+      "totalIRRMW": 4458,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T15:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4260,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4458,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T16:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4260,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4458,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T17:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4260,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4458,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T18:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T19:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T20:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T21:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T22:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-12T23:00:00.000Z",
-      "totalResourceMW": 16623,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16628,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4629,
+        "north": 4634,
         "west": 1066,
         "houston": 6523
       }
     },
     {
       "ts": "2026-12-13T00:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4098,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4296,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T01:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T02:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T03:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T04:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T05:00:00.000Z",
-      "totalResourceMW": 16566,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16571,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 4582,
+        "north": 4587,
         "west": 1066,
         "houston": 6513
       }
     },
     {
       "ts": "2026-12-13T06:00:00.000Z",
-      "totalResourceMW": 15637,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16279,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6221
       }
     },
     {
       "ts": "2026-12-13T07:00:00.000Z",
-      "totalResourceMW": 15784,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16426,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6368
       }
     },
     {
       "ts": "2026-12-13T08:00:00.000Z",
-      "totalResourceMW": 15784,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16426,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6368
       }
     },
     {
       "ts": "2026-12-13T09:00:00.000Z",
-      "totalResourceMW": 15784,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16426,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6368
       }
     },
     {
       "ts": "2026-12-13T10:00:00.000Z",
-      "totalResourceMW": 15784,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16426,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6368
       }
     },
     {
       "ts": "2026-12-13T11:00:00.000Z",
-      "totalResourceMW": 15784,
-      "totalIRRMW": 4354,
+      "totalResourceMW": 16426,
+      "totalIRRMW": 4552,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6368
       }
     },
     {
       "ts": "2026-12-13T12:00:00.000Z",
-      "totalResourceMW": 15830,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 16472,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T13:00:00.000Z",
-      "totalResourceMW": 15830,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16472,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4405,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T14:00:00.000Z",
-      "totalResourceMW": 15738,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16380,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T15:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T16:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T17:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T18:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T19:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T20:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T21:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T22:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-13T23:00:00.000Z",
-      "totalResourceMW": 15785,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16427,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3992,
+        "north": 4634,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T00:00:00.000Z",
-      "totalResourceMW": 15738,
-      "totalIRRMW": 4085,
+      "totalResourceMW": 16380,
+      "totalIRRMW": 4283,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T01:00:00.000Z",
-      "totalResourceMW": 15738,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 16380,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 4313,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T02:00:00.000Z",
-      "totalResourceMW": 15133,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 15775,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3708,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T03:00:00.000Z",
-      "totalResourceMW": 15133,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 15775,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3708,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T04:00:00.000Z",
-      "totalResourceMW": 15133,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 15775,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3708,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T05:00:00.000Z",
-      "totalResourceMW": 15133,
-      "totalIRRMW": 4114,
+      "totalResourceMW": 15775,
+      "totalIRRMW": 4312,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3708,
-        "north": 3945,
+        "north": 4587,
         "west": 1066,
         "houston": 6414
       }
     },
     {
       "ts": "2026-12-14T06:00:00.000Z",
-      "totalResourceMW": 14238,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14880,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3804,
+        "north": 4446,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T07:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T08:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T09:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T10:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T11:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T12:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4103,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4301,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T13:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4074,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4272,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T14:00:00.000Z",
-      "totalResourceMW": 14274,
-      "totalIRRMW": 4074,
+      "totalResourceMW": 14916,
+      "totalIRRMW": 4272,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3840,
+        "north": 4482,
         "west": 932,
         "houston": 6151
       }
     },
     {
       "ts": "2026-12-14T15:00:00.000Z",
-      "totalResourceMW": 14651,
-      "totalIRRMW": 4274,
+      "totalResourceMW": 15293,
+      "totalIRRMW": 4472,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 1001,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T16:00:00.000Z",
-      "totalResourceMW": 14651,
-      "totalIRRMW": 4274,
+      "totalResourceMW": 15293,
+      "totalIRRMW": 4472,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 1001,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T17:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 4274,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4472,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T18:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 4274,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4472,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T19:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 4274,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4472,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T20:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 3894,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4092,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T21:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 3894,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4092,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T22:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 3894,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 4092,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-14T23:00:00.000Z",
-      "totalResourceMW": 14582,
-      "totalIRRMW": 3614,
+      "totalResourceMW": 15224,
+      "totalIRRMW": 3812,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3897,
+        "north": 4539,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T00:00:00.000Z",
-      "totalResourceMW": 14535,
-      "totalIRRMW": 3894,
+      "totalResourceMW": 15177,
+      "totalIRRMW": 4092,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3850,
+        "north": 4492,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T01:00:00.000Z",
-      "totalResourceMW": 14535,
-      "totalIRRMW": 4176,
+      "totalResourceMW": 15177,
+      "totalIRRMW": 4374,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3850,
+        "north": 4492,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T02:00:00.000Z",
-      "totalResourceMW": 14535,
-      "totalIRRMW": 4176,
+      "totalResourceMW": 15177,
+      "totalIRRMW": 4374,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3850,
+        "north": 4492,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T03:00:00.000Z",
-      "totalResourceMW": 14535,
-      "totalIRRMW": 3964,
+      "totalResourceMW": 15177,
+      "totalIRRMW": 4162,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3850,
+        "north": 4492,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T04:00:00.000Z",
-      "totalResourceMW": 14535,
-      "totalIRRMW": 3964,
+      "totalResourceMW": 15177,
+      "totalIRRMW": 4162,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3850,
+        "north": 4492,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T05:00:00.000Z",
-      "totalResourceMW": 14664,
-      "totalIRRMW": 3964,
+      "totalResourceMW": 15306,
+      "totalIRRMW": 4162,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3351,
-        "north": 3979,
+        "north": 4621,
         "west": 932,
         "houston": 6402
       }
     },
     {
       "ts": "2026-12-15T06:00:00.000Z",
-      "totalResourceMW": 14025,
-      "totalIRRMW": 3888,
+      "totalResourceMW": 14662,
+      "totalIRRMW": 4086,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3979,
+        "north": 4616,
         "west": 932,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T07:00:00.000Z",
-      "totalResourceMW": 14022,
-      "totalIRRMW": 3758,
+      "totalResourceMW": 14659,
+      "totalIRRMW": 3956,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3979,
+        "north": 4616,
         "west": 929,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T08:00:00.000Z",
-      "totalResourceMW": 13893,
-      "totalIRRMW": 3758,
+      "totalResourceMW": 14530,
+      "totalIRRMW": 3956,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3850,
+        "north": 4487,
         "west": 929,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T09:00:00.000Z",
-      "totalResourceMW": 13893,
-      "totalIRRMW": 3758,
+      "totalResourceMW": 14530,
+      "totalIRRMW": 3956,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3850,
+        "north": 4487,
         "west": 929,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T10:00:00.000Z",
-      "totalResourceMW": 13893,
-      "totalIRRMW": 3479,
+      "totalResourceMW": 14530,
+      "totalIRRMW": 3677,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3850,
+        "north": 4487,
         "west": 929,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T11:00:00.000Z",
-      "totalResourceMW": 13893,
-      "totalIRRMW": 3479,
+      "totalResourceMW": 14530,
+      "totalIRRMW": 3677,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3850,
+        "north": 4487,
         "west": 929,
         "houston": 6055
       }
     },
     {
       "ts": "2026-12-15T12:00:00.000Z",
-      "totalResourceMW": 13088,
-      "totalIRRMW": 3479,
+      "totalResourceMW": 13725,
+      "totalIRRMW": 3677,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 2995,
+        "north": 3632,
         "west": 929,
         "houston": 6105
       }
     },
     {
       "ts": "2026-12-15T13:00:00.000Z",
-      "totalResourceMW": 13088,
-      "totalIRRMW": 3450,
+      "totalResourceMW": 13725,
+      "totalIRRMW": 3648,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 2995,
+        "north": 3632,
         "west": 929,
         "houston": 6105
       }
     },
     {
       "ts": "2026-12-15T14:00:00.000Z",
-      "totalResourceMW": 14025,
-      "totalIRRMW": 3450,
+      "totalResourceMW": 14662,
+      "totalIRRMW": 3648,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3259,
-        "north": 3295,
+        "north": 3932,
         "west": 929,
         "houston": 6542
       }
     },
     {
       "ts": "2026-12-15T15:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3744,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 3942,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T16:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T17:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T18:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T19:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T20:00:00.000Z",
-      "totalResourceMW": 14493,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15130,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3342,
+        "north": 3979,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T21:00:00.000Z",
-      "totalResourceMW": 14483,
-      "totalIRRMW": 3945,
+      "totalResourceMW": 15120,
+      "totalIRRMW": 4143,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3269,
-        "north": 3332,
+        "north": 3969,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T22:00:00.000Z",
-      "totalResourceMW": 14473,
-      "totalIRRMW": 3744,
+      "totalResourceMW": 15110,
+      "totalIRRMW": 3942,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3259,
-        "north": 3332,
+        "north": 3969,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-15T23:00:00.000Z",
-      "totalResourceMW": 14473,
-      "totalIRRMW": 3744,
+      "totalResourceMW": 15110,
+      "totalIRRMW": 3942,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3259,
-        "north": 3332,
+        "north": 3969,
         "west": 1079,
         "houston": 6803
       }
     },
     {
       "ts": "2026-12-16T00:00:00.000Z",
-      "totalResourceMW": 14189,
-      "totalIRRMW": 3783,
+      "totalResourceMW": 14826,
+      "totalIRRMW": 3981,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3059,
-        "north": 3285,
+        "north": 3922,
         "west": 1079,
         "houston": 6766
       }
     },
     {
       "ts": "2026-12-16T01:00:00.000Z",
-      "totalResourceMW": 14339,
-      "totalIRRMW": 4882,
+      "totalResourceMW": 14976,
+      "totalIRRMW": 5080,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3209,
-        "north": 3285,
+        "north": 3922,
         "west": 1079,
         "houston": 6766
       }
     },
     {
       "ts": "2026-12-16T02:00:00.000Z",
-      "totalResourceMW": 14091,
-      "totalIRRMW": 4882,
+      "totalResourceMW": 14728,
+      "totalIRRMW": 5080,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3209,
-        "north": 3037,
+        "north": 3674,
         "west": 1079,
         "houston": 6766
       }
     },
     {
       "ts": "2026-12-16T03:00:00.000Z",
-      "totalResourceMW": 14091,
-      "totalIRRMW": 4825,
+      "totalResourceMW": 14728,
+      "totalIRRMW": 5023,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3209,
-        "north": 3037,
+        "north": 3674,
         "west": 1079,
         "houston": 6766
       }
     },
     {
       "ts": "2026-12-16T04:00:00.000Z",
-      "totalResourceMW": 14091,
-      "totalIRRMW": 4825,
+      "totalResourceMW": 14728,
+      "totalIRRMW": 5023,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3209,
-        "north": 3037,
+        "north": 3674,
         "west": 1079,
         "houston": 6766
       }
     },
     {
       "ts": "2026-12-16T05:00:00.000Z",
-      "totalResourceMW": 14091,
-      "totalIRRMW": 4825,
+      "totalResourceMW": 14728,
+      "totalIRRMW": 5023,
       "totalNewEquipResourceMW": 4839,
       "zones": {
         "south": 3209,
-        "north": 3037,
+        "north": 3674,
         "west": 1079,
         "houston": 6766
+      }
+    },
+    {
+      "ts": "2026-12-16T06:00:00.000Z",
+      "totalResourceMW": 11701,
+      "totalIRRMW": 4975,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 479,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T07:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4975,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T08:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4975,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T09:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4975,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T10:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4936,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T11:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4936,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T12:00:00.000Z",
+      "totalResourceMW": 12301,
+      "totalIRRMW": 4604,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3209,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T13:00:00.000Z",
+      "totalResourceMW": 12151,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3059,
+        "north": 2802,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T14:00:00.000Z",
+      "totalResourceMW": 12099,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3059,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T15:00:00.000Z",
+      "totalResourceMW": 12099,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3059,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T16:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T17:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T18:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T19:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T20:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T21:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T22:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-16T23:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T00:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T01:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T02:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T03:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T04:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
+      }
+    },
+    {
+      "ts": "2026-12-17T05:00:00.000Z",
+      "totalResourceMW": 12089,
+      "totalIRRMW": 3837,
+      "totalNewEquipResourceMW": 4839,
+      "zones": {
+        "south": 3049,
+        "north": 2750,
+        "west": 1079,
+        "houston": 5211
       }
     }
   ]
