@@ -1,492 +1,18 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "updatedAt": "2026-12-17T15:33:44.237Z",
+    "updatedAt": "2026-12-17T19:59:28.143Z",
     "windowDays": 7,
     "source": "ERCOT Public Data API",
     "endpoint": "/np3-910-er/2d_agg_gen_summary",
-    "queryUsed": {},
+    "queryUsed": {
+      "SCEDTimestampFrom": "2026-12-10T07:59:28",
+      "SCEDTimestampTo": "2026-12-17T07:59:28"
+    },
     "renewablesDefinition": "wind + solar + hydro + other renewables (best-effort key matching)",
     "thermalDefinition": "gas + coal + nuclear + other thermal (best-effort key matching)"
   },
   "points": [
-    {
-      "ts": "2026-12-10T15:35:16.000Z",
-      "wind": 5247.38142601,
-      "solar": 27799.11369633,
-      "otherRenew": 5603.91454051,
-      "thermal": 18609.44210742,
-      "storageDischarge": 131.08749251,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T15:40:17.000Z",
-      "wind": 5008.99784009,
-      "solar": 27855.61513686,
-      "otherRenew": 5603.6557918,
-      "thermal": 18850.70036899,
-      "storageDischarge": 5.43439228,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T15:45:18.000Z",
-      "wind": 4749.79081838,
-      "solar": 28030.97007536,
-      "otherRenew": 5581.55423919,
-      "thermal": 18904.24746107,
-      "storageDischarge": 1.46798174,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T15:50:16.000Z",
-      "wind": 4571.75385575,
-      "solar": 28026.34058308,
-      "otherRenew": 5593.92326886,
-      "thermal": 18775.98715888,
-      "storageDischarge": 2.00641,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T15:55:18.000Z",
-      "wind": 4331.82846765,
-      "solar": 27928.50858831,
-      "otherRenew": 5587.66192766,
-      "thermal": 19067.12811588,
-      "storageDischarge": 2.7893994,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:00:21.000Z",
-      "wind": 4086.28287744,
-      "solar": 27858.66480779,
-      "otherRenew": 5591.62878838,
-      "thermal": 19406.77801822,
-      "storageDischarge": 4.4908679,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:05:18.000Z",
-      "wind": 3931.21485135,
-      "solar": 27827.11772584,
-      "otherRenew": 5744.80683593,
-      "thermal": 19152.17250048,
-      "storageDischarge": 6.59333145,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:10:17.000Z",
-      "wind": 3865.2650701,
-      "solar": 27744.50014829,
-      "otherRenew": 5743.71366808,
-      "thermal": 19105.33012305,
-      "storageDischarge": 6.76020583,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:15:18.000Z",
-      "wind": 3729.51089005,
-      "solar": 27643.44147229,
-      "otherRenew": 5664.04945081,
-      "thermal": 19288.6117302,
-      "storageDischarge": 22.78909191,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:20:17.000Z",
-      "wind": 3656.04280752,
-      "solar": 27462.35932898,
-      "otherRenew": 5660.0075406,
-      "thermal": 19067.86638187,
-      "storageDischarge": 227.7242588,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:25:17.000Z",
-      "wind": 3502.0904247,
-      "solar": 27446.3583672,
-      "otherRenew": 5773.53662604,
-      "thermal": 18968.00166438,
-      "storageDischarge": 168.99456032,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:30:17.000Z",
-      "wind": 3442.40092731,
-      "solar": 27358.51490807,
-      "otherRenew": 5789.04968368,
-      "thermal": 19638.06771766,
-      "storageDischarge": 28.14394229,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:35:17.000Z",
-      "wind": 3497.33602178,
-      "solar": 27339.10383725,
-      "otherRenew": 5629.81570589,
-      "thermal": 19378.35717688,
-      "storageDischarge": 37.68008787,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:40:18.000Z",
-      "wind": 3416.81208344,
-      "solar": 27199.08288145,
-      "otherRenew": 5628.5091961,
-      "thermal": 19558.70203088,
-      "storageDischarge": 98.29793419,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:45:17.000Z",
-      "wind": 3277.5491347,
-      "solar": 27088.4807446,
-      "otherRenew": 5817.37862717,
-      "thermal": 19463.16948841,
-      "storageDischarge": 133.87755347,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:50:17.000Z",
-      "wind": 3245.75145139,
-      "solar": 26971.246809,
-      "otherRenew": 5828.75083575,
-      "thermal": 19413.8483511,
-      "storageDischarge": 133.85699294,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T16:55:18.000Z",
-      "wind": 3198.90906654,
-      "solar": 26939.7626481,
-      "otherRenew": 5587.86187054,
-      "thermal": 19154.16339014,
-      "storageDischarge": 275.34954402,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:00:19.000Z",
-      "wind": 3153.49777595,
-      "solar": 26982.82758927,
-      "otherRenew": 5580.76752732,
-      "thermal": 19663.24582218,
-      "storageDischarge": 250.1624982,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:05:21.000Z",
-      "wind": 3063.65149018,
-      "solar": 26856.69167065,
-      "otherRenew": 5595.78939183,
-      "thermal": 19591.45750199,
-      "storageDischarge": 53.05052686,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:10:19.000Z",
-      "wind": 3036.42944287,
-      "solar": 26784.14017534,
-      "otherRenew": 5605.09010677,
-      "thermal": 19617.14884697,
-      "storageDischarge": 52.65517532,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:15:18.000Z",
-      "wind": 3051.51756795,
-      "solar": 26675.27325868,
-      "otherRenew": 5597.66883908,
-      "thermal": 19187.84396933,
-      "storageDischarge": 83.58543132,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:20:17.000Z",
-      "wind": 3005.16021828,
-      "solar": 26565.02438282,
-      "otherRenew": 5595.24766126,
-      "thermal": 19251.51798187,
-      "storageDischarge": 261.08625368,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:25:17.000Z",
-      "wind": 3028.588735,
-      "solar": 26454.57291531,
-      "otherRenew": 5709.82458911,
-      "thermal": 19274.01125739,
-      "storageDischarge": 260.07991971,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:30:18.000Z",
-      "wind": 2998.32262828,
-      "solar": 26282.3406018,
-      "otherRenew": 5713.16613017,
-      "thermal": 19615.71813164,
-      "storageDischarge": 92.76496996,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:35:18.000Z",
-      "wind": 2986.88579246,
-      "solar": 26205.01212632,
-      "otherRenew": 5685.0928011,
-      "thermal": 19306.35487674,
-      "storageDischarge": 68.20541271,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:40:19.000Z",
-      "wind": 3020.03234494,
-      "solar": 26150.91576278,
-      "otherRenew": 5683.81957467,
-      "thermal": 19005.99639938,
-      "storageDischarge": 198.60206256,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:45:19.000Z",
-      "wind": 3012.21047639,
-      "solar": 26054.02395653,
-      "otherRenew": 5679.25084849,
-      "thermal": 19634.16089045,
-      "storageDischarge": 39.17931917,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:50:22.000Z",
-      "wind": 3022.63922032,
-      "solar": 25967.1145215,
-      "otherRenew": 5672.74741731,
-      "thermal": 19478.09399424,
-      "storageDischarge": 68.11850707,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T17:55:18.000Z",
-      "wind": 3024.77107304,
-      "solar": 25898.46191134,
-      "otherRenew": 5653.37458044,
-      "thermal": 19463.18806706,
-      "storageDischarge": 25.72714519,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:00:19.000Z",
-      "wind": 3057.25787786,
-      "solar": 25808.16388863,
-      "otherRenew": 5650.73460054,
-      "thermal": 19178.39997851,
-      "storageDischarge": 47.35030522,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:05:18.000Z",
-      "wind": 3086.78658776,
-      "solar": 25746.44479441,
-      "otherRenew": 5591.44714261,
-      "thermal": 19128.65409349,
-      "storageDischarge": 49.76362708,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:10:17.000Z",
-      "wind": 3095.76462973,
-      "solar": 25771.58578109,
-      "otherRenew": 5583.48854167,
-      "thermal": 19065.36253725,
-      "storageDischarge": 51.15498611,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:15:16.000Z",
-      "wind": 3100.01479407,
-      "solar": 25738.35939168,
-      "otherRenew": 5538.76704693,
-      "thermal": 19085.82493244,
-      "storageDischarge": 0.58812504,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:20:16.000Z",
-      "wind": 3187.90210291,
-      "solar": 25731.33886861,
-      "otherRenew": 5537.82649999,
-      "thermal": 19082.03176187,
-      "storageDischarge": 0.3453902,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:25:17.000Z",
-      "wind": 3235.6963442,
-      "solar": 25697.63059091,
-      "otherRenew": 5493.34272612,
-      "thermal": 18772.288056,
-      "storageDischarge": 0.34660189,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:30:19.000Z",
-      "wind": 3250.64327474,
-      "solar": 25683.36988615,
-      "otherRenew": 5496.27748937,
-      "thermal": 18773.54188846,
-      "storageDischarge": 0.92602582,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:35:16.000Z",
-      "wind": 3265.62493917,
-      "solar": 25686.31753528,
-      "otherRenew": 5500.12173182,
-      "thermal": 18861.81328665,
-      "storageDischarge": 0.95478665,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:40:16.000Z",
-      "wind": 3239.37575515,
-      "solar": 25668.26721763,
-      "otherRenew": 5499.30699088,
-      "thermal": 18862.85393225,
-      "storageDischarge": 0.99627602,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:45:16.000Z",
-      "wind": 3278.9035046,
-      "solar": 25647.45537996,
-      "otherRenew": 5503.71081228,
-      "thermal": 18986.73653005,
-      "storageDischarge": 0.71469176,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:50:17.000Z",
-      "wind": 3313.3789551,
-      "solar": 25623.60059565,
-      "otherRenew": 5492.58064635,
-      "thermal": 19024.83537851,
-      "storageDischarge": 4.26153518,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T18:55:16.000Z",
-      "wind": 3349.84406941,
-      "solar": 25685.33427679,
-      "otherRenew": 5495.30014322,
-      "thermal": 18983.76204835,
-      "storageDischarge": 4.54669941,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:00:21.000Z",
-      "wind": 3420.88506398,
-      "solar": 25712.36038887,
-      "otherRenew": 5495.5844134,
-      "thermal": 18980.81549178,
-      "storageDischarge": 3.14790987,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:05:18.000Z",
-      "wind": 3502.16588878,
-      "solar": 25739.83239901,
-      "otherRenew": 5493.34533459,
-      "thermal": 19057.90540992,
-      "storageDischarge": 3.75643509,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:10:18.000Z",
-      "wind": 3533.99474744,
-      "solar": 25778.38040322,
-      "otherRenew": 5503.78800906,
-      "thermal": 18988.14202963,
-      "storageDischarge": 3.23003089,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:15:17.000Z",
-      "wind": 3587.24075645,
-      "solar": 25875.62404084,
-      "otherRenew": 5499.65487476,
-      "thermal": 18897.32133947,
-      "storageDischarge": 2.18670072,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:20:16.000Z",
-      "wind": 3690.4973335,
-      "solar": 25946.64956736,
-      "otherRenew": 5487.60240507,
-      "thermal": 18711.6326922,
-      "storageDischarge": 2.8838752,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:25:16.000Z",
-      "wind": 3783.32583224,
-      "solar": 26026.61504793,
-      "otherRenew": 5485.66827444,
-      "thermal": 18640.5041549,
-      "storageDischarge": 2.48847548,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:30:16.000Z",
-      "wind": 3815.59083785,
-      "solar": 26055.07644325,
-      "otherRenew": 5480.96706602,
-      "thermal": 18757.26768408,
-      "storageDischarge": 2.10477189,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:35:16.000Z",
-      "wind": 3893.73621661,
-      "solar": 26165.43734967,
-      "otherRenew": 5495.75571268,
-      "thermal": 18936.94754813,
-      "storageDischarge": 2.58370293,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:40:18.000Z",
-      "wind": 3985.53578236,
-      "solar": 26274.15673243,
-      "otherRenew": 5490.80390122,
-      "thermal": 18617.41089175,
-      "storageDischarge": 2.56790319,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:45:17.000Z",
-      "wind": 4119.52673245,
-      "solar": 26407.11887207,
-      "otherRenew": 5483.42957761,
-      "thermal": 18530.26900671,
-      "storageDischarge": 2.32750842,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:50:16.000Z",
-      "wind": 4206.76137785,
-      "solar": 26539.49964433,
-      "otherRenew": 5478.3951795,
-      "thermal": 18386.17999802,
-      "storageDischarge": 1.63497804,
-      "storageCharge": 0
-    },
-    {
-      "ts": "2026-12-10T19:55:17.000Z",
-      "wind": 4361.090183,
-      "solar": 26711.75413817,
-      "otherRenew": 5473.80375202,
-      "thermal": 18157.58115175,
-      "storageDischarge": 1.89501133,
-      "storageCharge": 0
-    },
     {
       "ts": "2026-12-10T20:00:18.000Z",
       "wind": 4560.51577123,
@@ -12095,6 +11621,2688 @@
       "otherRenew": 5791.88933034,
       "thermal": 39236.05937162,
       "storageDischarge": 198.34099603,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:00:21.000Z",
+      "wind": 12566.02508733,
+      "solar": 21.12763186,
+      "otherRenew": 5726.40441096,
+      "thermal": 39271.372802,
+      "storageDischarge": 87.41884857,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:05:21.000Z",
+      "wind": 12586.21062705,
+      "solar": 20.95027601,
+      "otherRenew": 5716.8744,
+      "thermal": 39291.355011,
+      "storageDischarge": 57.50836485,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:10:20.000Z",
+      "wind": 12539.72439092,
+      "solar": 20.65160979,
+      "otherRenew": 5715.41106981,
+      "thermal": 39196.45421341,
+      "storageDischarge": 82.39320738,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:15:19.000Z",
+      "wind": 12480.17632517,
+      "solar": 21.11615695,
+      "otherRenew": 5716.54230459,
+      "thermal": 39039.16445267,
+      "storageDischarge": 132.18050262,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:20:20.000Z",
+      "wind": 12392.70724902,
+      "solar": 20.93410681,
+      "otherRenew": 5715.46053571,
+      "thermal": 39062.47337883,
+      "storageDischarge": 125.23343583,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:25:19.000Z",
+      "wind": 12277.13573681,
+      "solar": 0.78127122,
+      "otherRenew": 5712.34820022,
+      "thermal": 39043.39852273,
+      "storageDischarge": 94.66398544,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:30:20.000Z",
+      "wind": 12155.78357975,
+      "solar": 0.76228264,
+      "otherRenew": 5717.99398401,
+      "thermal": 38879.8513863,
+      "storageDischarge": 47.57130782,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:35:18.000Z",
+      "wind": 12118.6461953,
+      "solar": 0.84828627,
+      "otherRenew": 5718.80854264,
+      "thermal": 38847.15455129,
+      "storageDischarge": 56.99846,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:40:20.000Z",
+      "wind": 12009.92330803,
+      "solar": 0.86676082,
+      "otherRenew": 5716.39111007,
+      "thermal": 38834.21438623,
+      "storageDischarge": 36.07203329,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:45:19.000Z",
+      "wind": 11850.76362015,
+      "solar": 0.73590914,
+      "otherRenew": 5724.30226013,
+      "thermal": 38821.7435743,
+      "storageDischarge": 60.36755952,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:50:19.000Z",
+      "wind": 11723.36772744,
+      "solar": 1.167938,
+      "otherRenew": 5717.95351399,
+      "thermal": 38888.96500055,
+      "storageDischarge": 103.29433579,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T06:55:20.000Z",
+      "wind": 11577.36453393,
+      "solar": 0.87105442,
+      "otherRenew": 5720.80537292,
+      "thermal": 39007.86306641,
+      "storageDischarge": 147.62674846,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:00:21.000Z",
+      "wind": 11400.30880549,
+      "solar": 1.2506502,
+      "otherRenew": 5716.88888876,
+      "thermal": 39083.9252054,
+      "storageDischarge": 269.55695372,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:05:20.000Z",
+      "wind": 11259.90050352,
+      "solar": 1.09352371,
+      "otherRenew": 5721.13523859,
+      "thermal": 39081.38565614,
+      "storageDischarge": 158.11522702,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:10:22.000Z",
+      "wind": 11078.74077877,
+      "solar": 1.02663818,
+      "otherRenew": 5719.54039292,
+      "thermal": 39207.8476594,
+      "storageDischarge": 183.66824713,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:15:20.000Z",
+      "wind": 10821.53562936,
+      "solar": 1.13007747,
+      "otherRenew": 5720.80786763,
+      "thermal": 39482.6546669,
+      "storageDischarge": 319.53267819,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:20:19.000Z",
+      "wind": 10603.17271957,
+      "solar": 0.72266683,
+      "otherRenew": 5719.33150431,
+      "thermal": 39549.79787343,
+      "storageDischarge": 564.51664755,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:25:18.000Z",
+      "wind": 10407.23300465,
+      "solar": 1.02526815,
+      "otherRenew": 5725.39521613,
+      "thermal": 39639.01279944,
+      "storageDischarge": 484.60290489,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:30:19.000Z",
+      "wind": 10217.97703438,
+      "solar": 1.10869191,
+      "otherRenew": 5724.17879435,
+      "thermal": 39698.47572696,
+      "storageDischarge": 390.56159662,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:35:19.000Z",
+      "wind": 10089.80207925,
+      "solar": 1.31646845,
+      "otherRenew": 5722.06306326,
+      "thermal": 39744.29690599,
+      "storageDischarge": 399.36252082,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:40:19.000Z",
+      "wind": 9966.09019654,
+      "solar": 0.88397238,
+      "otherRenew": 5722.56419511,
+      "thermal": 39872.87976968,
+      "storageDischarge": 410.17626829,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:45:19.000Z",
+      "wind": 9822.63083444,
+      "solar": 1.17575035,
+      "otherRenew": 5728.34842464,
+      "thermal": 39844.96172827,
+      "storageDischarge": 314.20610383,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:50:20.000Z",
+      "wind": 9796.28987616,
+      "solar": 1.09865656,
+      "otherRenew": 5730.79147407,
+      "thermal": 39805.21167922,
+      "storageDischarge": 238.75470048,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T07:55:20.000Z",
+      "wind": 9796.40195319,
+      "solar": 1.04952887,
+      "otherRenew": 5721.86731585,
+      "thermal": 39737.64127108,
+      "storageDischarge": 220.26397709,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:00:21.000Z",
+      "wind": 9766.96591961,
+      "solar": 1.03132751,
+      "otherRenew": 5724.58153322,
+      "thermal": 39741.84513813,
+      "storageDischarge": 188.60404385,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:05:20.000Z",
+      "wind": 9763.87906595,
+      "solar": 1.22125929,
+      "otherRenew": 5736.48408492,
+      "thermal": 39755.82197391,
+      "storageDischarge": 245.44556823,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:10:25.000Z",
+      "wind": 9698.79825736,
+      "solar": 1.4237834,
+      "otherRenew": 5734.31347856,
+      "thermal": 39765.25798588,
+      "storageDischarge": 361.36898858,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:15:22.000Z",
+      "wind": 9682.82845388,
+      "solar": 1.29397537,
+      "otherRenew": 5733.6239647,
+      "thermal": 39796.07903236,
+      "storageDischarge": 235.97783302,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:20:18.000Z",
+      "wind": 9734.78292871,
+      "solar": 1.1441294,
+      "otherRenew": 5731.23667783,
+      "thermal": 39826.37310969,
+      "storageDischarge": 235.91983655,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:25:18.000Z",
+      "wind": 9786.18652422,
+      "solar": 0.99776189,
+      "otherRenew": 5737.24683302,
+      "thermal": 39874.28898781,
+      "storageDischarge": 184.57032498,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:30:20.000Z",
+      "wind": 9849.76324586,
+      "solar": 1.07991532,
+      "otherRenew": 5739.80660572,
+      "thermal": 39921.20590633,
+      "storageDischarge": 272.27754135,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:35:21.000Z",
+      "wind": 9876.73478285,
+      "solar": 1.07604716,
+      "otherRenew": 5737.24207719,
+      "thermal": 39945.1685906,
+      "storageDischarge": 262.90879777,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:40:21.000Z",
+      "wind": 9912.13160838,
+      "solar": 1.38280624,
+      "otherRenew": 5739.51820487,
+      "thermal": 39939.58355349,
+      "storageDischarge": 265.42630208,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:45:21.000Z",
+      "wind": 9949.67971457,
+      "solar": 1.15911065,
+      "otherRenew": 5738.31143788,
+      "thermal": 39926.88783884,
+      "storageDischarge": 260.25335021,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:50:18.000Z",
+      "wind": 9923.72344832,
+      "solar": 1.34763952,
+      "otherRenew": 5734.02458694,
+      "thermal": 39943.28211563,
+      "storageDischarge": 452.99472309,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T08:55:19.000Z",
+      "wind": 9905.00645509,
+      "solar": 1.20984398,
+      "otherRenew": 5740.07534405,
+      "thermal": 39936.46727782,
+      "storageDischarge": 279.32347233,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:00:19.000Z",
+      "wind": 9935.21024628,
+      "solar": 1.12905279,
+      "otherRenew": 5749.26563959,
+      "thermal": 39984.50582611,
+      "storageDischarge": 115.76990977,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:05:19.000Z",
+      "wind": 9965.66208679,
+      "solar": 0.84438295,
+      "otherRenew": 5743.29273807,
+      "thermal": 40086.2699337,
+      "storageDischarge": 262.38717507,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:10:19.000Z",
+      "wind": 10006.20894502,
+      "solar": 1.30560079,
+      "otherRenew": 5750.45678028,
+      "thermal": 40168.63342589,
+      "storageDischarge": 203.52426249,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:15:19.000Z",
+      "wind": 10022.39316234,
+      "solar": 1.07272819,
+      "otherRenew": 5752.24169051,
+      "thermal": 40282.64193129,
+      "storageDischarge": 230.1821597,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:20:18.000Z",
+      "wind": 9962.77361265,
+      "solar": 1.20681766,
+      "otherRenew": 5752.05158312,
+      "thermal": 40513.56352299,
+      "storageDischarge": 185.3583245,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:25:18.000Z",
+      "wind": 9963.46353767,
+      "solar": 1.04039654,
+      "otherRenew": 5754.33466208,
+      "thermal": 40558.14391314,
+      "storageDischarge": 112.057142,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:30:18.000Z",
+      "wind": 9944.37026304,
+      "solar": 1.42189418,
+      "otherRenew": 5755.04594336,
+      "thermal": 40566.79925125,
+      "storageDischarge": 174.2383549,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:35:18.000Z",
+      "wind": 9921.47596145,
+      "solar": 1.39970448,
+      "otherRenew": 5748.96482111,
+      "thermal": 40546.7123782,
+      "storageDischarge": 195.19116433,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:40:20.000Z",
+      "wind": 9936.10486345,
+      "solar": 1.28033442,
+      "otherRenew": 5757.8386585,
+      "thermal": 40507.86270028,
+      "storageDischarge": 192.44298063,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:45:20.000Z",
+      "wind": 9950.39862089,
+      "solar": 1.36537608,
+      "otherRenew": 5758.00518131,
+      "thermal": 40636.4406585,
+      "storageDischarge": 283.19992399,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:50:20.000Z",
+      "wind": 9927.55970961,
+      "solar": 1.43227027,
+      "otherRenew": 5753.22661192,
+      "thermal": 40614.27104347,
+      "storageDischarge": 323.12197063,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T09:55:20.000Z",
+      "wind": 9784.52624333,
+      "solar": 1.08079278,
+      "otherRenew": 5756.78665313,
+      "thermal": 40660.59679311,
+      "storageDischarge": 449.78837055,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:00:22.000Z",
+      "wind": 9685.46151709,
+      "solar": 1.24314015,
+      "otherRenew": 5840.41966621,
+      "thermal": 40787.07021301,
+      "storageDischarge": 618.81741292,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:05:19.000Z",
+      "wind": 9605.02131822,
+      "solar": 0.84081011,
+      "otherRenew": 5854.34383171,
+      "thermal": 40803.20521372,
+      "storageDischarge": 912.96250474,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:10:20.000Z",
+      "wind": 9660.60487701,
+      "solar": 1.09609681,
+      "otherRenew": 5848.20946105,
+      "thermal": 40951.12390804,
+      "storageDischarge": 628.38011749,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:15:18.000Z",
+      "wind": 9689.29227612,
+      "solar": 1.0463444,
+      "otherRenew": 5850.70670859,
+      "thermal": 40970.97394996,
+      "storageDischarge": 810.67301978,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:20:18.000Z",
+      "wind": 9785.97486081,
+      "solar": 1.1536612,
+      "otherRenew": 5849.95484432,
+      "thermal": 40923.05069249,
+      "storageDischarge": 393.62827904,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:25:19.000Z",
+      "wind": 9886.67099444,
+      "solar": 1.01881682,
+      "otherRenew": 5847.78422228,
+      "thermal": 41012.04632806,
+      "storageDischarge": 521.60843642,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:30:19.000Z",
+      "wind": 9913.11239553,
+      "solar": 1.17840709,
+      "otherRenew": 5846.39724346,
+      "thermal": 40823.30115365,
+      "storageDischarge": 574.65536019,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:35:20.000Z",
+      "wind": 9914.55976122,
+      "solar": 1.07603272,
+      "otherRenew": 5850.2247185,
+      "thermal": 41005.34633469,
+      "storageDischarge": 681.57936498,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:40:21.000Z",
+      "wind": 9838.60516027,
+      "solar": 1.25533366,
+      "otherRenew": 5847.31278231,
+      "thermal": 41088.16967535,
+      "storageDischarge": 818.89394026,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:45:21.000Z",
+      "wind": 9789.1800462,
+      "solar": 0.92694116,
+      "otherRenew": 5848.03569995,
+      "thermal": 41144.10120427,
+      "storageDischarge": 1190.81555707,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:50:20.000Z",
+      "wind": 9749.28914251,
+      "solar": 258.6033398,
+      "otherRenew": 5846.92188772,
+      "thermal": 41164.54792046,
+      "storageDischarge": 1177.88202391,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T10:55:19.000Z",
+      "wind": 9690.89151667,
+      "solar": 258.98593716,
+      "otherRenew": 5846.38018992,
+      "thermal": 41094.96005868,
+      "storageDischarge": 1560.25293345,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:00:23.000Z",
+      "wind": 9650.18104009,
+      "solar": 1.15114725,
+      "otherRenew": 5934.4381251,
+      "thermal": 41040.22495198,
+      "storageDischarge": 2008.17757279,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:05:20.000Z",
+      "wind": 9686.57402481,
+      "solar": 1.05323051,
+      "otherRenew": 5934.34622987,
+      "thermal": 41015.16262197,
+      "storageDischarge": 2608.51707617,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:10:20.000Z",
+      "wind": 9674.42050622,
+      "solar": 1.13842747,
+      "otherRenew": 5934.79684875,
+      "thermal": 41025.28034162,
+      "storageDischarge": 2726.06814522,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:15:20.000Z",
+      "wind": 9642.79746143,
+      "solar": 1.1268057,
+      "otherRenew": 5926.80108238,
+      "thermal": 40975.41624033,
+      "storageDischarge": 2933.75715781,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:20:19.000Z",
+      "wind": 9550.86340386,
+      "solar": 1.37065108,
+      "otherRenew": 5925.71250093,
+      "thermal": 41089.28931319,
+      "storageDischarge": 3372.00821395,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:25:19.000Z",
+      "wind": 9518.86696197,
+      "solar": 1.17677926,
+      "otherRenew": 5932.59635416,
+      "thermal": 41165.44269835,
+      "storageDischarge": 3430.1783436,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:30:19.000Z",
+      "wind": 9515.59157291,
+      "solar": 1.20757337,
+      "otherRenew": 5931.57483558,
+      "thermal": 41154.81250166,
+      "storageDischarge": 3708.8831989,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:35:19.000Z",
+      "wind": 9452.44599919,
+      "solar": 0.84100412,
+      "otherRenew": 5929.30739965,
+      "thermal": 41123.79247677,
+      "storageDischarge": 4318.84093195,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:40:21.000Z",
+      "wind": 9396.75138681,
+      "solar": 1.09791125,
+      "otherRenew": 5931.93883662,
+      "thermal": 41246.42710733,
+      "storageDischarge": 4638.24348568,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:45:24.000Z",
+      "wind": 9346.93217496,
+      "solar": 0.85257004,
+      "otherRenew": 5933.98270475,
+      "thermal": 41258.32629168,
+      "storageDischarge": 4968.60063571,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:50:21.000Z",
+      "wind": 9253.75810937,
+      "solar": 1.20633047,
+      "otherRenew": 5943.07740422,
+      "thermal": 41202.08718585,
+      "storageDischarge": 5288.48290365,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T11:55:22.000Z",
+      "wind": 9212.25060677,
+      "solar": 0.99771542,
+      "otherRenew": 5935.04457806,
+      "thermal": 41149.78370261,
+      "storageDischarge": 5813.99735273,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:00:23.000Z",
+      "wind": 9155.29304027,
+      "solar": 1.12528322,
+      "otherRenew": 5941.05541484,
+      "thermal": 40910.23779654,
+      "storageDischarge": 6498.48366504,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:05:24.000Z",
+      "wind": 9103.17220342,
+      "solar": 0.98949295,
+      "otherRenew": 5923.75784174,
+      "thermal": 40885.08360183,
+      "storageDischarge": 7230.6110038,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:10:21.000Z",
+      "wind": 9142.77249162,
+      "solar": 0.80316408,
+      "otherRenew": 5920.8112309,
+      "thermal": 40908.30082452,
+      "storageDischarge": 7493.39237959,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:15:27.000Z",
+      "wind": 9170.76820185,
+      "solar": 1.33145554,
+      "otherRenew": 5919.95264239,
+      "thermal": 40938.08134984,
+      "storageDischarge": 7747.39131274,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:20:19.000Z",
+      "wind": 9143.92413845,
+      "solar": 0.89823394,
+      "otherRenew": 5924.46080873,
+      "thermal": 40924.74016261,
+      "storageDischarge": 8136.50973458,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:25:19.000Z",
+      "wind": 9108.73280921,
+      "solar": 0.70351945,
+      "otherRenew": 5923.19346795,
+      "thermal": 40953.45121526,
+      "storageDischarge": 8233.1045702,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:30:19.000Z",
+      "wind": 9035.92285943,
+      "solar": 1.00173372,
+      "otherRenew": 5915.48989228,
+      "thermal": 40909.53250217,
+      "storageDischarge": 8829.65038807,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:35:26.000Z",
+      "wind": 8854.95042982,
+      "solar": 1.026194,
+      "otherRenew": 5917.35928738,
+      "thermal": 40867.7735033,
+      "storageDischarge": 9074.87729275,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:40:20.000Z",
+      "wind": 8729.2753473,
+      "solar": 258.41222533,
+      "otherRenew": 5916.33044098,
+      "thermal": 40979.95911145,
+      "storageDischarge": 9292.51362412,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:45:20.000Z",
+      "wind": 8594.43948119,
+      "solar": 258.3209037,
+      "otherRenew": 5918.86631291,
+      "thermal": 41317.38595247,
+      "storageDischarge": 9607.32719263,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:48:17.000Z",
+      "wind": 8538.94709284,
+      "solar": 0.86954301,
+      "otherRenew": 5924.19136175,
+      "thermal": 41361.99123883,
+      "storageDischarge": 10108.17698672,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:48:51.000Z",
+      "wind": 8506.23160141,
+      "solar": 1.14188292,
+      "otherRenew": 5925.89972493,
+      "thermal": 41400.58497321,
+      "storageDischarge": 10089.4991155,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:50:20.000Z",
+      "wind": 8469.18997123,
+      "solar": 0.63985103,
+      "otherRenew": 5912.6274652,
+      "thermal": 41470.39638352,
+      "storageDischarge": 10052.21228524,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T12:55:20.000Z",
+      "wind": 8298.41224611,
+      "solar": 1.12681925,
+      "otherRenew": 5915.65907646,
+      "thermal": 41573.88199591,
+      "storageDischarge": 10043.20944738,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:00:23.000Z",
+      "wind": 8208.20448254,
+      "solar": 1.31436354,
+      "otherRenew": 5912.31965965,
+      "thermal": 41775.49589443,
+      "storageDischarge": 9700.38250414,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:05:23.000Z",
+      "wind": 8386.94239822,
+      "solar": 3.29796366,
+      "otherRenew": 5909.19247263,
+      "thermal": 41830.52242442,
+      "storageDischarge": 9541.45097414,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:10:24.000Z",
+      "wind": 8431.68076233,
+      "solar": 11.17805828,
+      "otherRenew": 5902.6943084,
+      "thermal": 42400.80361056,
+      "storageDischarge": 9178.16923826,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:15:24.000Z",
+      "wind": 8598.64076205,
+      "solar": 36.65446895,
+      "otherRenew": 5898.40260138,
+      "thermal": 42543.0392425,
+      "storageDischarge": 8457.81781979,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:17:26.000Z",
+      "wind": 8635.26148632,
+      "solar": 53.40939733,
+      "otherRenew": 5900.76001022,
+      "thermal": 42586.76119852,
+      "storageDischarge": 8495.38414686,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:20:23.000Z",
+      "wind": 8692.53807606,
+      "solar": 89.85925245,
+      "otherRenew": 5899.57476346,
+      "thermal": 42886.64961981,
+      "storageDischarge": 7882.85518658,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:25:21.000Z",
+      "wind": 8762.58441076,
+      "solar": 219.59317324,
+      "otherRenew": 5900.0046788,
+      "thermal": 43097.91565942,
+      "storageDischarge": 7087.80973799,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:30:22.000Z",
+      "wind": 8892.93219547,
+      "solar": 460.26525382,
+      "otherRenew": 5894.82133259,
+      "thermal": 43235.59836637,
+      "storageDischarge": 6379.16530197,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:35:23.000Z",
+      "wind": 8955.51287107,
+      "solar": 890.78213079,
+      "otherRenew": 5890.85598933,
+      "thermal": 43100.36617062,
+      "storageDischarge": 6025.27876004,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:40:22.000Z",
+      "wind": 8995.075441,
+      "solar": 1502.4295596,
+      "otherRenew": 5895.02784613,
+      "thermal": 42856.94958301,
+      "storageDischarge": 5101.98117732,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:45:23.000Z",
+      "wind": 8973.61098841,
+      "solar": 2246.25489584,
+      "otherRenew": 5894.35424826,
+      "thermal": 42281.16452456,
+      "storageDischarge": 4395.20268833,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:50:22.000Z",
+      "wind": 8990.7245979,
+      "solar": 3248.28980445,
+      "otherRenew": 5895.58903452,
+      "thermal": 41612.64576951,
+      "storageDischarge": 3914.33650836,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T13:55:23.000Z",
+      "wind": 9075.48445754,
+      "solar": 4388.82033065,
+      "otherRenew": 5900.03849992,
+      "thermal": 41084.5548766,
+      "storageDischarge": 2848.17375579,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:00:23.000Z",
+      "wind": 9394.60686061,
+      "solar": 5764.669852,
+      "otherRenew": 5711.69879009,
+      "thermal": 40659.40452279,
+      "storageDischarge": 1688.20442146,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:05:24.000Z",
+      "wind": 9510.04623284,
+      "solar": 7277.62432284,
+      "otherRenew": 5709.33332359,
+      "thermal": 39400.57889051,
+      "storageDischarge": 1134.88001408,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:10:21.000Z",
+      "wind": 9523.34025903,
+      "solar": 8993.89317983,
+      "otherRenew": 5703.11885766,
+      "thermal": 37730.10656016,
+      "storageDischarge": 825.89006768,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:15:20.000Z",
+      "wind": 9539.20733892,
+      "solar": 10688.84769007,
+      "otherRenew": 5708.94535601,
+      "thermal": 36068.16679858,
+      "storageDischarge": 854.37385464,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:20:19.000Z",
+      "wind": 9573.21766618,
+      "solar": 12466.15679702,
+      "otherRenew": 5709.46932094,
+      "thermal": 34707.95108067,
+      "storageDischarge": 726.09356136,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:25:19.000Z",
+      "wind": 9542.2813511,
+      "solar": 14276.98497736,
+      "otherRenew": 5718.21960514,
+      "thermal": 33282.04450345,
+      "storageDischarge": 423.90709376,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:30:18.000Z",
+      "wind": 9275.77125047,
+      "solar": 16131.9765501,
+      "otherRenew": 5729.75082157,
+      "thermal": 31742.76616978,
+      "storageDischarge": 353.87067856,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:35:18.000Z",
+      "wind": 9184.11764805,
+      "solar": 18030.35638904,
+      "otherRenew": 5726.4870929,
+      "thermal": 30116.0410645,
+      "storageDischarge": 124.56634114,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:40:18.000Z",
+      "wind": 9066.59548512,
+      "solar": 19883.4627012,
+      "otherRenew": 5724.3965987,
+      "thermal": 28602.8777256,
+      "storageDischarge": 112.75517656,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:45:18.000Z",
+      "wind": 8851.50202361,
+      "solar": 21462.23916387,
+      "otherRenew": 5732.66849936,
+      "thermal": 27356.60584516,
+      "storageDischarge": 151.75737802,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:50:18.000Z",
+      "wind": 8590.49085435,
+      "solar": 23236.70937764,
+      "otherRenew": 5743.38625521,
+      "thermal": 25776.5462135,
+      "storageDischarge": 179.70501201,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T14:55:18.000Z",
+      "wind": 8334.51558756,
+      "solar": 24592.98443007,
+      "otherRenew": 5748.61156087,
+      "thermal": 24773.8120086,
+      "storageDischarge": 195.320792,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:00:21.000Z",
+      "wind": 8051.22711293,
+      "solar": 26123.87087392,
+      "otherRenew": 5747.91794303,
+      "thermal": 23433.86402034,
+      "storageDischarge": 161.77172824,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:05:19.000Z",
+      "wind": 7760.0753193,
+      "solar": 27694.69159674,
+      "otherRenew": 5746.0862765,
+      "thermal": 22343.7995069,
+      "storageDischarge": 298.7698833,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:10:20.000Z",
+      "wind": 7374.12533626,
+      "solar": 28583.46398425,
+      "otherRenew": 5752.78206395,
+      "thermal": 21714.07991075,
+      "storageDischarge": 224.36432987,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:15:18.000Z",
+      "wind": 7051.40625641,
+      "solar": 29332.60256195,
+      "otherRenew": 5754.31207082,
+      "thermal": 21293.17483305,
+      "storageDischarge": 379.38990021,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:20:18.000Z",
+      "wind": 6722.54216118,
+      "solar": 29753.98836708,
+      "otherRenew": 5746.20443611,
+      "thermal": 20945.78422725,
+      "storageDischarge": 480.76196816,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:25:18.000Z",
+      "wind": 6398.23143669,
+      "solar": 30107.67238187,
+      "otherRenew": 5748.72455116,
+      "thermal": 20667.55416643,
+      "storageDischarge": 481.03292738,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:30:19.000Z",
+      "wind": 6149.61893593,
+      "solar": 30382.90985894,
+      "otherRenew": 5748.87915788,
+      "thermal": 20457.48575997,
+      "storageDischarge": 326.39688842,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:35:21.000Z",
+      "wind": 5900.10258342,
+      "solar": 30464.05455112,
+      "otherRenew": 5796.26681203,
+      "thermal": 20543.58967065,
+      "storageDischarge": 392.6564687,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:40:19.000Z",
+      "wind": 5731.80744963,
+      "solar": 30667.42884922,
+      "otherRenew": 5800.25633846,
+      "thermal": 20322.6187365,
+      "storageDischarge": 226.87104803,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:45:20.000Z",
+      "wind": 5546.15763091,
+      "solar": 30773.48894286,
+      "otherRenew": 5799.2360214,
+      "thermal": 19975.13249003,
+      "storageDischarge": 203.67411055,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:50:19.000Z",
+      "wind": 5450.05612923,
+      "solar": 30821.98709797,
+      "otherRenew": 5803.73675128,
+      "thermal": 19751.31687116,
+      "storageDischarge": 191.62625375,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T15:55:19.000Z",
+      "wind": 5328.59400343,
+      "solar": 30767.89682435,
+      "otherRenew": 5806.97360802,
+      "thermal": 19581.57478475,
+      "storageDischarge": 329.77586111,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:00:20.000Z",
+      "wind": 5332.15897149,
+      "solar": 30734.37373852,
+      "otherRenew": 5810.17495147,
+      "thermal": 19422.64255927,
+      "storageDischarge": 200.72443787,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:05:20.000Z",
+      "wind": 5304.99405136,
+      "solar": 30663.11569476,
+      "otherRenew": 5808.01885573,
+      "thermal": 19404.61669872,
+      "storageDischarge": 210.99240821,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:10:22.000Z",
+      "wind": 5328.60290593,
+      "solar": 30614.74746298,
+      "otherRenew": 5805.59239443,
+      "thermal": 18947.85846899,
+      "storageDischarge": 186.54780135,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:15:21.000Z",
+      "wind": 5562.714246,
+      "solar": 30517.42166924,
+      "otherRenew": 5799.67593881,
+      "thermal": 18843.87018248,
+      "storageDischarge": 114.23126623,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:20:20.000Z",
+      "wind": 5737.016807,
+      "solar": 30479.4015479,
+      "otherRenew": 5800.00104253,
+      "thermal": 18507.18533121,
+      "storageDischarge": 91.17489376,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:25:20.000Z",
+      "wind": 6043.91723575,
+      "solar": 30358.44365167,
+      "otherRenew": 5800.79899822,
+      "thermal": 18316.06205056,
+      "storageDischarge": 84.46246559,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:30:21.000Z",
+      "wind": 6322.47988469,
+      "solar": 30192.55409914,
+      "otherRenew": 5795.28311176,
+      "thermal": 18106.00059376,
+      "storageDischarge": 61.62542407,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:35:19.000Z",
+      "wind": 6584.8992135,
+      "solar": 30183.12139511,
+      "otherRenew": 5801.92090322,
+      "thermal": 17850.34627972,
+      "storageDischarge": 57.48813598,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:40:19.000Z",
+      "wind": 6901.64463859,
+      "solar": 29956.47700476,
+      "otherRenew": 5801.1953979,
+      "thermal": 17551.92677556,
+      "storageDischarge": 56.61896246,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:45:21.000Z",
+      "wind": 7162.92138004,
+      "solar": 29826.40816575,
+      "otherRenew": 5803.48390048,
+      "thermal": 17268.24070816,
+      "storageDischarge": 34.09369857,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:50:20.000Z",
+      "wind": 7435.29604092,
+      "solar": 29673.81650543,
+      "otherRenew": 5796.97782389,
+      "thermal": 17108.7609546,
+      "storageDischarge": 28.87740367,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T16:55:20.000Z",
+      "wind": 7669.66979911,
+      "solar": 29451.75130462,
+      "otherRenew": 5804.57868048,
+      "thermal": 17052.27594815,
+      "storageDischarge": 17.03755153,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:00:22.000Z",
+      "wind": 7867.30980592,
+      "solar": 29245.18321871,
+      "otherRenew": 5809.37709129,
+      "thermal": 17016.45972739,
+      "storageDischarge": 25.54665588,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:05:22.000Z",
+      "wind": 7958.38882118,
+      "solar": 29105.64038348,
+      "otherRenew": 5813.75752083,
+      "thermal": 16929.15004288,
+      "storageDischarge": 22.70021831,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:10:21.000Z",
+      "wind": 8239.90285953,
+      "solar": 28954.83149266,
+      "otherRenew": 5813.87223418,
+      "thermal": 16594.56344472,
+      "storageDischarge": 21.08675578,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:15:21.000Z",
+      "wind": 8427.35961449,
+      "solar": 28740.92804169,
+      "otherRenew": 5815.05655663,
+      "thermal": 16364.68583641,
+      "storageDischarge": 26.16926196,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:20:20.000Z",
+      "wind": 8650.58252871,
+      "solar": 28580.95364212,
+      "otherRenew": 5811.13489062,
+      "thermal": 16106.27542363,
+      "storageDischarge": 19.27467993,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:25:20.000Z",
+      "wind": 8888.60593825,
+      "solar": 28462.85732817,
+      "otherRenew": 5812.75179106,
+      "thermal": 16003.49619363,
+      "storageDischarge": 17.2487555,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:30:20.000Z",
+      "wind": 9019.02925483,
+      "solar": 28356.62737917,
+      "otherRenew": 5821.071481,
+      "thermal": 16014.95821021,
+      "storageDischarge": 13.50576421,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:35:19.000Z",
+      "wind": 9100.61187146,
+      "solar": 28254.14735364,
+      "otherRenew": 5799.41321678,
+      "thermal": 16110.90538905,
+      "storageDischarge": 6.11710619,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:40:20.000Z",
+      "wind": 9370.70410609,
+      "solar": 27970.99453258,
+      "otherRenew": 5802.68299723,
+      "thermal": 16038.50552235,
+      "storageDischarge": 0.51526015,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:45:20.000Z",
+      "wind": 9603.58133794,
+      "solar": 27828.69854855,
+      "otherRenew": 5798.73795843,
+      "thermal": 15840.30355952,
+      "storageDischarge": 0.34891062,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:50:20.000Z",
+      "wind": 9687.65893955,
+      "solar": 27553.58494067,
+      "otherRenew": 5804.00147862,
+      "thermal": 15818.47099803,
+      "storageDischarge": 0.00002714,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T17:55:20.000Z",
+      "wind": 9801.116298,
+      "solar": 27299.70122385,
+      "otherRenew": 5805.17598885,
+      "thermal": 15807.6891893,
+      "storageDischarge": 0.00001408,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:00:22.000Z",
+      "wind": 10090.32240742,
+      "solar": 27207.53201007,
+      "otherRenew": 5813.1017158,
+      "thermal": 15867.0243654,
+      "storageDischarge": 0.04301445,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:05:20.000Z",
+      "wind": 10426.31888823,
+      "solar": 27219.72438192,
+      "otherRenew": 5809.36529773,
+      "thermal": 15879.46198307,
+      "storageDischarge": 3.8212333,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:10:19.000Z",
+      "wind": 10394.17369919,
+      "solar": 26788.19481039,
+      "otherRenew": 5806.86871166,
+      "thermal": 15852.11968682,
+      "storageDischarge": 4.32914279,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:15:24.000Z",
+      "wind": 10574.36139637,
+      "solar": 26820.48045349,
+      "otherRenew": 5794.30085182,
+      "thermal": 15873.30163799,
+      "storageDischarge": 2.12588647,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:20:19.000Z",
+      "wind": 10524.71273899,
+      "solar": 26158.70127379,
+      "otherRenew": 5788.29408072,
+      "thermal": 15904.38220034,
+      "storageDischarge": 157.21932436,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:25:19.000Z",
+      "wind": 10283.46288989,
+      "solar": 26085.58288763,
+      "otherRenew": 5786.39189321,
+      "thermal": 15886.70163093,
+      "storageDischarge": 157.8129365,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:30:19.000Z",
+      "wind": 10615.57493048,
+      "solar": 25946.29016958,
+      "otherRenew": 5772.47495364,
+      "thermal": 15937.69497333,
+      "storageDischarge": 15.51546904,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:35:18.000Z",
+      "wind": 10910.96747377,
+      "solar": 26021.22949598,
+      "otherRenew": 5772.3244296,
+      "thermal": 15988.08236824,
+      "storageDischarge": 40.0669399,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:40:19.000Z",
+      "wind": 11094.77341166,
+      "solar": 25831.62940643,
+      "otherRenew": 5770.59129371,
+      "thermal": 16000.53788434,
+      "storageDischarge": 33.80995795,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:45:19.000Z",
+      "wind": 11219.97938602,
+      "solar": 25911.45023298,
+      "otherRenew": 5764.59809847,
+      "thermal": 15963.87649546,
+      "storageDischarge": 10.67586199,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:50:18.000Z",
+      "wind": 11326.71180663,
+      "solar": 25908.50498723,
+      "otherRenew": 5757.04790205,
+      "thermal": 15923.7056428,
+      "storageDischarge": 18.49602282,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T18:55:18.000Z",
+      "wind": 11314.72856548,
+      "solar": 25905.13805007,
+      "otherRenew": 5763.76400997,
+      "thermal": 15839.59933589,
+      "storageDischarge": 9.40187465,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:00:20.000Z",
+      "wind": 11374.28124457,
+      "solar": 25968.03049945,
+      "otherRenew": 5806.31547761,
+      "thermal": 15910.37904761,
+      "storageDischarge": 4.47548081,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:05:18.000Z",
+      "wind": 11611.08536267,
+      "solar": 25607.56272839,
+      "otherRenew": 5798.08526891,
+      "thermal": 16000.59849439,
+      "storageDischarge": 152.93406798,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:10:20.000Z",
+      "wind": 11554.22725605,
+      "solar": 25658.8992791,
+      "otherRenew": 5795.85369724,
+      "thermal": 16035.33677266,
+      "storageDischarge": 150.65147586,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:15:17.000Z",
+      "wind": 11533.12608414,
+      "solar": 25749.73926685,
+      "otherRenew": 5796.27691999,
+      "thermal": 16047.19129489,
+      "storageDischarge": 4.34901217,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:20:17.000Z",
+      "wind": 11662.11395594,
+      "solar": 25803.14409731,
+      "otherRenew": 5796.56381805,
+      "thermal": 16087.76499484,
+      "storageDischarge": 4.36145441,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:25:17.000Z",
+      "wind": 11627.49030494,
+      "solar": 25778.07712029,
+      "otherRenew": 5793.38722273,
+      "thermal": 16041.40181778,
+      "storageDischarge": 13.95124189,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:30:18.000Z",
+      "wind": 11601.35502041,
+      "solar": 25939.73247049,
+      "otherRenew": 5793.92155154,
+      "thermal": 16071.82775377,
+      "storageDischarge": 0.94707604,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:35:17.000Z",
+      "wind": 11661.84837207,
+      "solar": 25853.93915318,
+      "otherRenew": 5796.34404766,
+      "thermal": 16094.76650964,
+      "storageDischarge": 0.93833908,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:40:18.000Z",
+      "wind": 11692.93657946,
+      "solar": 25688.23871134,
+      "otherRenew": 5773.99875534,
+      "thermal": 16111.74278234,
+      "storageDischarge": 0.90787491,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:45:18.000Z",
+      "wind": 11611.70201287,
+      "solar": 25791.40967653,
+      "otherRenew": 5735.88846054,
+      "thermal": 16198.51985716,
+      "storageDischarge": 10.54918787,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:50:17.000Z",
+      "wind": 11663.31563115,
+      "solar": 25599.18366383,
+      "otherRenew": 5739.37029475,
+      "thermal": 16137.77087782,
+      "storageDischarge": 10.52293134,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T19:55:17.000Z",
+      "wind": 11837.25189593,
+      "solar": 26659.33919726,
+      "otherRenew": 5741.19384409,
+      "thermal": 16032.10396026,
+      "storageDischarge": 4.6960428,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:00:19.000Z",
+      "wind": 11920.07053624,
+      "solar": 26551.28098891,
+      "otherRenew": 5741.40016753,
+      "thermal": 16093.6115453,
+      "storageDischarge": 184.23580339,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:05:20.000Z",
+      "wind": 11882.914143,
+      "solar": 26421.99663654,
+      "otherRenew": 5743.28772814,
+      "thermal": 15955.39168678,
+      "storageDischarge": 184.24274421,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:10:19.000Z",
+      "wind": 11797.44466316,
+      "solar": 26444.72755287,
+      "otherRenew": 5738.84716989,
+      "thermal": 16035.23699294,
+      "storageDischarge": 184.23267225,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:15:18.000Z",
+      "wind": 11726.61137568,
+      "solar": 26635.20151709,
+      "otherRenew": 5738.0044546,
+      "thermal": 16117.86148189,
+      "storageDischarge": 167.94227193,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:20:18.000Z",
+      "wind": 11806.97659483,
+      "solar": 26501.68116878,
+      "otherRenew": 5732.92877333,
+      "thermal": 16223.84477459,
+      "storageDischarge": 173.11553951,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:25:18.000Z",
+      "wind": 11581.70777601,
+      "solar": 26595.15918253,
+      "otherRenew": 5736.17663512,
+      "thermal": 16343.55208336,
+      "storageDischarge": 205.31023826,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:30:19.000Z",
+      "wind": 11553.68927356,
+      "solar": 26562.49104188,
+      "otherRenew": 5737.62033654,
+      "thermal": 16348.26917312,
+      "storageDischarge": 205.42787853,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:35:19.000Z",
+      "wind": 11507.57416684,
+      "solar": 26723.89160297,
+      "otherRenew": 5732.08395657,
+      "thermal": 16464.68187867,
+      "storageDischarge": 1.33628161,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:40:19.000Z",
+      "wind": 11314.1441736,
+      "solar": 26770.23900292,
+      "otherRenew": 5728.84477858,
+      "thermal": 16651.68443296,
+      "storageDischarge": 0.33698924,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:45:19.000Z",
+      "wind": 11038.3358201,
+      "solar": 26364.01501511,
+      "otherRenew": 5731.64079195,
+      "thermal": 16855.82576416,
+      "storageDischarge": 202.02214143,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:50:18.000Z",
+      "wind": 11148.87428004,
+      "solar": 25894.95836709,
+      "otherRenew": 5726.86279675,
+      "thermal": 16895.56740103,
+      "storageDischarge": 202.01183213,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T20:55:18.000Z",
+      "wind": 11173.05335137,
+      "solar": 25954.14041589,
+      "otherRenew": 5723.39676432,
+      "thermal": 16701.15728293,
+      "storageDischarge": 200.04820057,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:00:20.000Z",
+      "wind": 11034.16427213,
+      "solar": 25265.65537808,
+      "otherRenew": 5729.43670601,
+      "thermal": 16764.42507373,
+      "storageDischarge": 0.09345526,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:05:19.000Z",
+      "wind": 11062.83657429,
+      "solar": 25289.928493,
+      "otherRenew": 5725.37150627,
+      "thermal": 16927.95730839,
+      "storageDischarge": 0.10896489,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:10:18.000Z",
+      "wind": 11042.42195452,
+      "solar": 25369.19470451,
+      "otherRenew": 5721.04899787,
+      "thermal": 16765.54351412,
+      "storageDischarge": 0.11241401,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:15:18.000Z",
+      "wind": 10894.73537649,
+      "solar": 25377.64673422,
+      "otherRenew": 5721.29373297,
+      "thermal": 16589.90443884,
+      "storageDischarge": 0.11188982,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:20:17.000Z",
+      "wind": 10913.66758792,
+      "solar": 25131.49348162,
+      "otherRenew": 5728.88837918,
+      "thermal": 16661.34370397,
+      "storageDischarge": 0.45300143,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:25:19.000Z",
+      "wind": 10846.69373662,
+      "solar": 24948.53509949,
+      "otherRenew": 5724.36764112,
+      "thermal": 16808.46955214,
+      "storageDischarge": 12.39820624,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:30:20.000Z",
+      "wind": 10878.30451002,
+      "solar": 24473.61846231,
+      "otherRenew": 5722.6071796,
+      "thermal": 17022.48247717,
+      "storageDischarge": 0.913024,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:35:17.000Z",
+      "wind": 10732.72726733,
+      "solar": 24122.71176789,
+      "otherRenew": 5724.03751183,
+      "thermal": 17334.0283557,
+      "storageDischarge": 10.6538624,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:40:19.000Z",
+      "wind": 10777.9814218,
+      "solar": 23870.98602204,
+      "otherRenew": 5721.02661031,
+      "thermal": 17488.66726481,
+      "storageDischarge": 7.91762443,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:45:18.000Z",
+      "wind": 10711.11208574,
+      "solar": 22915.40294693,
+      "otherRenew": 5723.06500224,
+      "thermal": 18035.48605798,
+      "storageDischarge": 6.40757335,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:50:17.000Z",
+      "wind": 10759.87457019,
+      "solar": 22398.90773151,
+      "otherRenew": 5719.97072173,
+      "thermal": 18371.12854658,
+      "storageDischarge": 6.17923376,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T21:55:18.000Z",
+      "wind": 10877.45015842,
+      "solar": 22135.04073576,
+      "otherRenew": 5721.87774455,
+      "thermal": 18309.36618326,
+      "storageDischarge": 7.88122164,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:00:21.000Z",
+      "wind": 10995.07746747,
+      "solar": 21241.59081982,
+      "otherRenew": 5723.15877176,
+      "thermal": 17955.93855534,
+      "storageDischarge": 6.552316,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:05:19.000Z",
+      "wind": 11216.96655189,
+      "solar": 20593.53674732,
+      "otherRenew": 5723.08869035,
+      "thermal": 18202.81960176,
+      "storageDischarge": 6.92977327,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:10:18.000Z",
+      "wind": 11649.95907749,
+      "solar": 19654.13459895,
+      "otherRenew": 5718.26658407,
+      "thermal": 18397.41747238,
+      "storageDischarge": 16.88434059,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:15:20.000Z",
+      "wind": 11560.18174254,
+      "solar": 19284.44930814,
+      "otherRenew": 5723.95871492,
+      "thermal": 18799.55388437,
+      "storageDischarge": 101.07206166,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:20:19.000Z",
+      "wind": 12545.64426667,
+      "solar": 18019.76167106,
+      "otherRenew": 5727.94384834,
+      "thermal": 19319.30901919,
+      "storageDischarge": 155.10550754,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:22:22.000Z",
+      "wind": 12761.71693458,
+      "solar": 17627.92601889,
+      "otherRenew": 5739.67015634,
+      "thermal": 19670.48473237,
+      "storageDischarge": 296.33394342,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:25:19.000Z",
+      "wind": 12632.58963255,
+      "solar": 16618.60089606,
+      "otherRenew": 5726.32873009,
+      "thermal": 20828.8346263,
+      "storageDischarge": 346.55408872,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:30:19.000Z",
+      "wind": 12776.87412366,
+      "solar": 14922.15391296,
+      "otherRenew": 5725.96479147,
+      "thermal": 22226.22884057,
+      "storageDischarge": 238.82644793,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:32:41.000Z",
+      "wind": 12479.43851865,
+      "solar": 14035.53463628,
+      "otherRenew": 5726.49838148,
+      "thermal": 22884.48372887,
+      "storageDischarge": 418.11345826,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:35:18.000Z",
+      "wind": 12607.66716877,
+      "solar": 13148.51318472,
+      "otherRenew": 5752.23125256,
+      "thermal": 23588.03874491,
+      "storageDischarge": 617.82047011,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:40:18.000Z",
+      "wind": 12378.41838701,
+      "solar": 11403.48202994,
+      "otherRenew": 5773.37945992,
+      "thermal": 25107.56016451,
+      "storageDischarge": 799.4578381,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:45:18.000Z",
+      "wind": 12045.2936215,
+      "solar": 9703.16622841,
+      "otherRenew": 5774.70347964,
+      "thermal": 26385.89551062,
+      "storageDischarge": 1525.23265806,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:48:18.000Z",
+      "wind": 11922.35423895,
+      "solar": 8662.73764431,
+      "otherRenew": 5770.88671663,
+      "thermal": 26785.70881386,
+      "storageDischarge": 2249.7755359,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:50:20.000Z",
+      "wind": 11771.44088698,
+      "solar": 8056.8911501,
+      "otherRenew": 5774.78771736,
+      "thermal": 27267.72344739,
+      "storageDischarge": 2473.53104269,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T22:55:21.000Z",
+      "wind": 11470.31097475,
+      "solar": 6535.93224231,
+      "otherRenew": 5770.78001735,
+      "thermal": 28290.75817488,
+      "storageDischarge": 3154.67768722,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:00:22.000Z",
+      "wind": 11131.64639444,
+      "solar": 5144.80367826,
+      "otherRenew": 5822.85860555,
+      "thermal": 28615.0146332,
+      "storageDischarge": 4582.47715648,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:05:19.000Z",
+      "wind": 10760.17006933,
+      "solar": 3830.03610526,
+      "otherRenew": 5823.80570622,
+      "thermal": 29322.0736724,
+      "storageDischarge": 5317.84753347,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:07:01.000Z",
+      "wind": 10631.56080112,
+      "solar": 3438.63406668,
+      "otherRenew": 5830.40593936,
+      "thermal": 29545.78552305,
+      "storageDischarge": 6022.8954971,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:10:18.000Z",
+      "wind": 10396.81724813,
+      "solar": 2746.28659643,
+      "otherRenew": 5831.50374516,
+      "thermal": 29815.93891172,
+      "storageDischarge": 6877.23696093,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:13:13.000Z",
+      "wind": 10318.18634607,
+      "solar": 2219.8135481,
+      "otherRenew": 5819.09405056,
+      "thermal": 30136.85812358,
+      "storageDischarge": 7514.71052602,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:15:19.000Z",
+      "wind": 10198.00544125,
+      "solar": 1888.38258528,
+      "otherRenew": 5819.27771719,
+      "thermal": 30331.81307341,
+      "storageDischarge": 7393.07638988,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:20:18.000Z",
+      "wind": 9988.54975858,
+      "solar": 1227.44283281,
+      "otherRenew": 5819.77645946,
+      "thermal": 30839.52750979,
+      "storageDischarge": 7891.8297403,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:23:06.000Z",
+      "wind": 9920.73500016,
+      "solar": 909.32559611,
+      "otherRenew": 5828.9966677,
+      "thermal": 31088.11591886,
+      "storageDischarge": 8372.79727381,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:25:18.000Z",
+      "wind": 9906.00422733,
+      "solar": 722.94564593,
+      "otherRenew": 5824.49905241,
+      "thermal": 31355.89102898,
+      "storageDischarge": 8354.49116341,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:28:02.000Z",
+      "wind": 9881.79981841,
+      "solar": 545.91976141,
+      "otherRenew": 5819.75256725,
+      "thermal": 31618.35048984,
+      "storageDischarge": 8369.08328596,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:30:21.000Z",
+      "wind": 9927.30445906,
+      "solar": 411.28795369,
+      "otherRenew": 5818.81641075,
+      "thermal": 31746.64220272,
+      "storageDischarge": 8346.14391591,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:35:20.000Z",
+      "wind": 9968.99362633,
+      "solar": 212.29794951,
+      "otherRenew": 5836.39253448,
+      "thermal": 32080.24857734,
+      "storageDischarge": 8661.6635551,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:40:19.000Z",
+      "wind": 10102.5207695,
+      "solar": 88.40558857,
+      "otherRenew": 5839.12720975,
+      "thermal": 32304.98303555,
+      "storageDischarge": 8783.08769841,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:45:19.000Z",
+      "wind": 10240.90627257,
+      "solar": 27.26240538,
+      "otherRenew": 5841.08352434,
+      "thermal": 32332.44206689,
+      "storageDischarge": 8823.20516633,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:50:19.000Z",
+      "wind": 10431.05983825,
+      "solar": 5.77439989,
+      "otherRenew": 5838.16951589,
+      "thermal": 32362.02987407,
+      "storageDischarge": 8924.46947199,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-15T23:55:19.000Z",
+      "wind": 10727.05196835,
+      "solar": 2.11815809,
+      "otherRenew": 5841.89197172,
+      "thermal": 32465.59577583,
+      "storageDischarge": 8555.94293174,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:00:23.000Z",
+      "wind": 10892.23318535,
+      "solar": 1.32783649,
+      "otherRenew": 5884.41900049,
+      "thermal": 32648.35722183,
+      "storageDischarge": 8122.57531547,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:05:20.000Z",
+      "wind": 11320.41761849,
+      "solar": 1.21220374,
+      "otherRenew": 5893.57587721,
+      "thermal": 32699.47964881,
+      "storageDischarge": 7782.30992841,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:10:20.000Z",
+      "wind": 11764.64254739,
+      "solar": 0.88821423,
+      "otherRenew": 5886.79172483,
+      "thermal": 32761.65673516,
+      "storageDischarge": 7518.07191144,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:15:20.000Z",
+      "wind": 12226.51211624,
+      "solar": 1.09741276,
+      "otherRenew": 5888.47867178,
+      "thermal": 32707.32423089,
+      "storageDischarge": 7106.04308182,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:20:20.000Z",
+      "wind": 12778.59187433,
+      "solar": 1.49921092,
+      "otherRenew": 5890.66253387,
+      "thermal": 32747.0597745,
+      "storageDischarge": 6653.84885666,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:25:19.000Z",
+      "wind": 13171.99709888,
+      "solar": 1.65413732,
+      "otherRenew": 5892.95566358,
+      "thermal": 32781.08538339,
+      "storageDischarge": 6252.08672022,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:30:20.000Z",
+      "wind": 13568.19976913,
+      "solar": 1.75956911,
+      "otherRenew": 5892.74521557,
+      "thermal": 32796.56330774,
+      "storageDischarge": 5859.61781825,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:35:19.000Z",
+      "wind": 13930.43757721,
+      "solar": 1.91210611,
+      "otherRenew": 5891.95263547,
+      "thermal": 32916.26187764,
+      "storageDischarge": 5623.80344467,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:40:21.000Z",
+      "wind": 14311.88626627,
+      "solar": 1.74879205,
+      "otherRenew": 5899.41319832,
+      "thermal": 32892.94203542,
+      "storageDischarge": 5351.02176299,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:45:21.000Z",
+      "wind": 14650.49146432,
+      "solar": 2.12874363,
+      "otherRenew": 5902.63886253,
+      "thermal": 32736.60188208,
+      "storageDischarge": 5194.30271503,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:50:19.000Z",
+      "wind": 15077.11014537,
+      "solar": 1.72468276,
+      "otherRenew": 5901.42523526,
+      "thermal": 32421.09631656,
+      "storageDischarge": 4944.46036592,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T00:55:20.000Z",
+      "wind": 15504.90725034,
+      "solar": 1.50263409,
+      "otherRenew": 5899.53091086,
+      "thermal": 32348.62989412,
+      "storageDischarge": 4831.27106635,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:00:22.000Z",
+      "wind": 15723.90188222,
+      "solar": 1.55888377,
+      "otherRenew": 5905.88003172,
+      "thermal": 32687.66261647,
+      "storageDischarge": 4227.88558493,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:05:21.000Z",
+      "wind": 16115.72293532,
+      "solar": 1.63241094,
+      "otherRenew": 5917.92002963,
+      "thermal": 32731.56825231,
+      "storageDischarge": 3832.84360602,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:10:21.000Z",
+      "wind": 16464.44577541,
+      "solar": 1.69069953,
+      "otherRenew": 5907.87231736,
+      "thermal": 32739.64671872,
+      "storageDischarge": 3487.39435874,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:15:20.000Z",
+      "wind": 16713.63549096,
+      "solar": 1.66325887,
+      "otherRenew": 5911.02406577,
+      "thermal": 32687.98797218,
+      "storageDischarge": 3538.9299134,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:20:20.000Z",
+      "wind": 17016.75150879,
+      "solar": 1.61309919,
+      "otherRenew": 5914.40699932,
+      "thermal": 32550.30611144,
+      "storageDischarge": 3100.38481024,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:25:19.000Z",
+      "wind": 17326.6150918,
+      "solar": 1.80591723,
+      "otherRenew": 5905.79675087,
+      "thermal": 32606.49964128,
+      "storageDischarge": 3206.02915,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:30:21.000Z",
+      "wind": 17767.73642206,
+      "solar": 2.08900214,
+      "otherRenew": 5912.57092866,
+      "thermal": 32518.99459098,
+      "storageDischarge": 2939.54161032,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:35:20.000Z",
+      "wind": 18156.13006407,
+      "solar": 1.79649976,
+      "otherRenew": 5908.71552167,
+      "thermal": 32449.75192319,
+      "storageDischarge": 2862.22521602,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:40:20.000Z",
+      "wind": 18439.72545792,
+      "solar": 1.75336013,
+      "otherRenew": 5908.41123988,
+      "thermal": 32370.69919537,
+      "storageDischarge": 2743.14541191,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:45:19.000Z",
+      "wind": 18936.05160374,
+      "solar": 2.38272548,
+      "otherRenew": 5917.23177197,
+      "thermal": 31992.36834631,
+      "storageDischarge": 2577.03451708,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:50:19.000Z",
+      "wind": 19271.56110317,
+      "solar": 2.48629891,
+      "otherRenew": 5920.29028322,
+      "thermal": 31773.19206832,
+      "storageDischarge": 2572.60992265,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T01:55:20.000Z",
+      "wind": 19498.03942195,
+      "solar": 1.89838443,
+      "otherRenew": 5922.47690207,
+      "thermal": 31814.36694215,
+      "storageDischarge": 2400.49318845,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:00:22.000Z",
+      "wind": 19618.90040996,
+      "solar": 2.21680695,
+      "otherRenew": 5882.76095641,
+      "thermal": 32143.44068371,
+      "storageDischarge": 1874.85585195,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:05:22.000Z",
+      "wind": 19721.16234994,
+      "solar": 0.61747156,
+      "otherRenew": 5876.00381592,
+      "thermal": 32287.32471535,
+      "storageDischarge": 1772.36589663,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:10:21.000Z",
+      "wind": 19837.18689837,
+      "solar": 0.60744173,
+      "otherRenew": 5871.49552231,
+      "thermal": 32421.61532662,
+      "storageDischarge": 1727.16347461,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:15:26.000Z",
+      "wind": 19788.10537024,
+      "solar": 0.6522458,
+      "otherRenew": 5877.75159684,
+      "thermal": 32539.44914148,
+      "storageDischarge": 1639.59075088,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:20:22.000Z",
+      "wind": 19903.88749016,
+      "solar": 0.49136286,
+      "otherRenew": 5880.90726753,
+      "thermal": 32440.11767779,
+      "storageDischarge": 1350.99879312,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:25:21.000Z",
+      "wind": 20085.98936787,
+      "solar": 0.87108027,
+      "otherRenew": 5883.77088807,
+      "thermal": 32302.63426111,
+      "storageDischarge": 1287.76667468,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:30:19.000Z",
+      "wind": 20359.43515742,
+      "solar": 0.66184373,
+      "otherRenew": 5881.71704018,
+      "thermal": 32202.47734968,
+      "storageDischarge": 1154.50394845,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:35:18.000Z",
+      "wind": 20588.70698947,
+      "solar": 0.50222579,
+      "otherRenew": 5880.66336678,
+      "thermal": 32144.70502506,
+      "storageDischarge": 1161.89920665,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:40:19.000Z",
+      "wind": 20769.9771574,
+      "solar": 0.5543286,
+      "otherRenew": 5883.23251049,
+      "thermal": 32011.09608899,
+      "storageDischarge": 979.37689819,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:45:19.000Z",
+      "wind": 21057.94688124,
+      "solar": 0.69978925,
+      "otherRenew": 5891.75926275,
+      "thermal": 31891.07570444,
+      "storageDischarge": 934.01725656,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:50:18.000Z",
+      "wind": 21314.84647268,
+      "solar": 1.06996849,
+      "otherRenew": 5878.30524465,
+      "thermal": 31855.71808646,
+      "storageDischarge": 907.23130514,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T02:55:19.000Z",
+      "wind": 21551.71985134,
+      "solar": 1.23200541,
+      "otherRenew": 5794.25037728,
+      "thermal": 31812.68652485,
+      "storageDischarge": 809.37850213,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:00:21.000Z",
+      "wind": 21711.00438704,
+      "solar": 1.02219996,
+      "otherRenew": 5799.64888099,
+      "thermal": 31898.82764293,
+      "storageDischarge": 458.05194703,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:05:20.000Z",
+      "wind": 21943.90698337,
+      "solar": 1.41001932,
+      "otherRenew": 5798.23353917,
+      "thermal": 31756.66237603,
+      "storageDischarge": 460.46074722,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:10:21.000Z",
+      "wind": 22079.69978002,
+      "solar": 0.53483469,
+      "otherRenew": 5792.89498976,
+      "thermal": 31534.70372711,
+      "storageDischarge": 535.62288868,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:15:20.000Z",
+      "wind": 22255.03669074,
+      "solar": 0.71152145,
+      "otherRenew": 5797.61131026,
+      "thermal": 31440.42988084,
+      "storageDischarge": 509.57834168,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:20:20.000Z",
+      "wind": 22440.87915813,
+      "solar": 0.82113805,
+      "otherRenew": 5797.79949775,
+      "thermal": 31257.79783092,
+      "storageDischarge": 388.36338959,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:25:19.000Z",
+      "wind": 22672.87028793,
+      "solar": 0.59260719,
+      "otherRenew": 5800.0607231,
+      "thermal": 31071.97156463,
+      "storageDischarge": 354.80236632,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:30:20.000Z",
+      "wind": 22836.88697572,
+      "solar": 0.52549413,
+      "otherRenew": 5799.53048494,
+      "thermal": 30871.10612796,
+      "storageDischarge": 300.59754229,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:35:20.000Z",
+      "wind": 22999.57998191,
+      "solar": 0.66330221,
+      "otherRenew": 5801.97736047,
+      "thermal": 30776.39099537,
+      "storageDischarge": 506.77807459,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:40:18.000Z",
+      "wind": 23191.50575814,
+      "solar": 0.54488604,
+      "otherRenew": 5791.74031721,
+      "thermal": 30635.42123578,
+      "storageDischarge": 483.73518879,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:45:18.000Z",
+      "wind": 23353.71610307,
+      "solar": 0.61168581,
+      "otherRenew": 5795.57477631,
+      "thermal": 30309.07864593,
+      "storageDischarge": 461.89691295,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:50:18.000Z",
+      "wind": 23495.54939706,
+      "solar": 0.52441574,
+      "otherRenew": 5798.80142908,
+      "thermal": 30187.67972456,
+      "storageDischarge": 393.6450911,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T03:55:22.000Z",
+      "wind": 23646.32487863,
+      "solar": 0.51075904,
+      "otherRenew": 5798.22322408,
+      "thermal": 30121.70841382,
+      "storageDischarge": 372.68392113,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:00:23.000Z",
+      "wind": 23744.89925077,
+      "solar": 0.56660892,
+      "otherRenew": 5798.14402394,
+      "thermal": 30045.64805446,
+      "storageDischarge": 77.82479266,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:05:21.000Z",
+      "wind": 23880.52133303,
+      "solar": 0.52392647,
+      "otherRenew": 5804.78800547,
+      "thermal": 29589.62624214,
+      "storageDischarge": 20.07125565,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:10:22.000Z",
+      "wind": 24029.39446946,
+      "solar": 0.52063604,
+      "otherRenew": 5799.93104556,
+      "thermal": 29457.272382,
+      "storageDischarge": 9.57131271,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:15:27.000Z",
+      "wind": 24162.04686213,
+      "solar": 0.65019373,
+      "otherRenew": 5798.80773999,
+      "thermal": 29225.1534947,
+      "storageDischarge": 27.97713139,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:20:22.000Z",
+      "wind": 24350.94313143,
+      "solar": 0.45008389,
+      "otherRenew": 5798.78567247,
+      "thermal": 29155.24029003,
+      "storageDischarge": 26.47683828,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:25:22.000Z",
+      "wind": 24553.81671258,
+      "solar": 0.60212219,
+      "otherRenew": 5813.651098,
+      "thermal": 28960.97894894,
+      "storageDischarge": 6.49346105,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:30:23.000Z",
+      "wind": 24727.01197243,
+      "solar": 0.63524412,
+      "otherRenew": 5811.84967477,
+      "thermal": 28854.79991506,
+      "storageDischarge": 1.0353844,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:35:21.000Z",
+      "wind": 25004.98066568,
+      "solar": 0.57367795,
+      "otherRenew": 5814.99895767,
+      "thermal": 28583.09499382,
+      "storageDischarge": 0.94935095,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:40:21.000Z",
+      "wind": 25200.67421971,
+      "solar": 0.55953609,
+      "otherRenew": 5813.68859011,
+      "thermal": 28473.13707469,
+      "storageDischarge": 3.5795606,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:45:21.000Z",
+      "wind": 25363.66296795,
+      "solar": 0.56182217,
+      "otherRenew": 5818.37463491,
+      "thermal": 28391.68985043,
+      "storageDischarge": 3.52030978,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:50:21.000Z",
+      "wind": 25582.09091782,
+      "solar": 8.68443692,
+      "otherRenew": 5821.3918946,
+      "thermal": 28262.32782624,
+      "storageDischarge": 4.41883793,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T04:55:21.000Z",
+      "wind": 25784.36626448,
+      "solar": 3.53457393,
+      "otherRenew": 5820.88508113,
+      "thermal": 27959.41662655,
+      "storageDischarge": 6.07610129,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:00:23.000Z",
+      "wind": 26075.03034653,
+      "solar": 1.94411699,
+      "otherRenew": 5817.27469241,
+      "thermal": 27488.33904866,
+      "storageDischarge": 20.77878029,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:05:21.000Z",
+      "wind": 26225.38477617,
+      "solar": 2.64298647,
+      "otherRenew": 5815.93458201,
+      "thermal": 27313.17322956,
+      "storageDischarge": 0.61162904,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:10:20.000Z",
+      "wind": 26365.05196004,
+      "solar": 4.04229057,
+      "otherRenew": 5840.34969035,
+      "thermal": 27081.50480388,
+      "storageDischarge": 0.6352538,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:15:21.000Z",
+      "wind": 26412.7979207,
+      "solar": 4.65268504,
+      "otherRenew": 5837.34057225,
+      "thermal": 26909.12103437,
+      "storageDischarge": 7.7763258,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:20:20.000Z",
+      "wind": 26437.49250793,
+      "solar": 4.46894556,
+      "otherRenew": 5822.42488991,
+      "thermal": 26856.89284537,
+      "storageDischarge": 6.9570804,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:25:21.000Z",
+      "wind": 26438.58525286,
+      "solar": 3.50172057,
+      "otherRenew": 5838.8920859,
+      "thermal": 26614.35737811,
+      "storageDischarge": 9.85111312,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:30:19.000Z",
+      "wind": 26530.84527031,
+      "solar": 3.11681643,
+      "otherRenew": 5755.10938361,
+      "thermal": 26544.43311296,
+      "storageDischarge": 6.71372875,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:35:20.000Z",
+      "wind": 26670.00879916,
+      "solar": 3.18135941,
+      "otherRenew": 5754.73828487,
+      "thermal": 26553.00922607,
+      "storageDischarge": 5.37728418,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:40:21.000Z",
+      "wind": 26683.82070515,
+      "solar": 3.66535463,
+      "otherRenew": 5758.11124222,
+      "thermal": 26484.27300323,
+      "storageDischarge": 6.13681476,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:45:19.000Z",
+      "wind": 26675.97405049,
+      "solar": 2.78853186,
+      "otherRenew": 5759.15311222,
+      "thermal": 26209.39372156,
+      "storageDischarge": 10.29838918,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:50:19.000Z",
+      "wind": 26734.62802586,
+      "solar": 3.05640831,
+      "otherRenew": 5760.21496533,
+      "thermal": 26139.00397871,
+      "storageDischarge": 10.1242149,
+      "storageCharge": 0
+    },
+    {
+      "ts": "2026-12-16T05:55:21.000Z",
+      "wind": 26813.47936997,
+      "solar": 3.76394433,
+      "otherRenew": 5715.77888028,
+      "thermal": 26031.09699892,
+      "storageDischarge": 21.94657487,
       "storageCharge": 0
     }
   ]
