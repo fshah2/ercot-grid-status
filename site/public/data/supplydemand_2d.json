@@ -1,2331 +1,19 @@
 {
   "meta": {
     "schemaVersion": 2,
-    "updatedAt": "2026-12-24T06:58:43.097Z",
+    "updatedAt": "2026-12-24T14:40:51.721Z",
     "windowDays": 2,
     "source": "ERCOT Public Data API",
     "endpoint": "/np3-910-er/2d_agg_gen_summary",
     "queryUsed": {
-      "SCEDTimestampFrom": "2026-12-16T18:58:43",
-      "SCEDTimestampTo": "2026-12-23T18:58:43"
+      "SCEDTimestampFrom": "2026-12-17T02:40:51",
+      "SCEDTimestampTo": "2026-12-24T02:40:51"
     },
     "headroomAvailable": false,
     "headroomNote": "ERCOT isn't currently publishing available-capacity (HASL) values in the 2-Day Aggregated Generation Summary; every HASL field is empty. Headroom is left blank rather than estimated from generation.",
     "notes": "Demand is the hourly system load for the hour containing each SCED timestamp (both in UTC). This report lags real time by about 2 days."
   },
   "points": [
-    {
-      "ts": "2026-12-20T05:55:18.000Z",
-      "demandMW": 50953.69,
-      "genTelemMW": 50100.92546,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:00:22.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 50046.03877,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:05:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49897.08555,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:10:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49785.59617,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:15:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49719.30215,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:20:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49670.15654,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:25:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49553.58518,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:30:17.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49374.9931,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:35:17.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49209.76154,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:40:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 48883.27309,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:45:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 49037.86942,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:50:17.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 48902.35252,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T06:55:18.000Z",
-      "demandMW": 49614.87,
-      "genTelemMW": 48689.29864,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:00:24.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48777.2819,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:05:20.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48465.44766,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:10:21.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48350.46177,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:15:18.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48610.84472,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:20:17.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48428.92218,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:25:17.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48315.21393,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:30:17.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48317.92919,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:35:16.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48292.6954,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:40:17.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48028.81526,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:45:17.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48236.57476,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:50:18.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48329.82822,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T07:55:18.000Z",
-      "demandMW": 48605.56,
-      "genTelemMW": 48237.95731,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:00:22.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48271.78806,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:05:19.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48389.15087,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:10:20.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48336.06058,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:15:19.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48461.61279,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:20:16.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48177.44222,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:25:20.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48204.27761,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:30:17.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48234.35175,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:35:19.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48151.39982,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:40:17.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 47941.54611,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:45:18.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 47979.9824,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:50:19.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48100.10354,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T08:55:16.000Z",
-      "demandMW": 48401.27,
-      "genTelemMW": 48110.31743,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:00:18.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 48100.66206,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:05:18.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 48025.64487,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:10:18.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 48132.84825,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:15:17.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47980.05689,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:20:16.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47983.00786,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:25:16.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47930.78159,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:30:16.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 48141.74886,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:35:18.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47889.55863,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:40:17.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47927.7366,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:45:18.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47860.13884,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:50:19.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47764.42994,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T09:55:17.000Z",
-      "demandMW": 48188,
-      "genTelemMW": 47950.99435,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:00:20.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48080.50859,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:05:18.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48011.05585,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:10:19.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 47879.873,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:15:18.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48049.59268,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:20:19.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 47927.31903,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:25:17.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48036.38887,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:30:18.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48084.11999,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:35:16.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48232.02675,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:40:17.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48304.23669,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:45:18.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48453.50885,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:50:16.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48304.54717,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T10:55:18.000Z",
-      "demandMW": 48335.97,
-      "genTelemMW": 48298.37249,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:00:19.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48307.59048,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:05:17.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48583.68806,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:10:17.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48618.06318,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:15:16.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48627.97545,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:20:16.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48798.8483,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:25:16.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 48637.69252,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:30:19.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49052.23257,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:35:16.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49110.1721,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:40:18.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49110.57984,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:45:17.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49098.94541,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:50:17.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49355.72982,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T11:55:18.000Z",
-      "demandMW": 49099.6,
-      "genTelemMW": 49406.06862,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:00:22.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 49370.55805,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:05:23.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 49414.63917,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:10:19.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 49709.48918,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:15:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 49796.63286,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:20:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50012.8747,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:25:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50113.55522,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:30:18.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50020.10791,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:35:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 49942.81445,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:40:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50213.62674,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:45:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50491.10823,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:50:19.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50508.76109,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T12:55:17.000Z",
-      "demandMW": 50236.42,
-      "genTelemMW": 50642.49674,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:00:19.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 50937.46625,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:05:18.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 50986.02036,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:10:17.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51038.13368,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:15:17.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51392.46583,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:20:17.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51450.93047,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:25:17.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51417.85788,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:30:18.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51540.76999,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:35:16.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51652.40061,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:40:18.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51814.8455,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:45:18.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51898.54383,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:50:16.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 52083.26689,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T13:55:16.000Z",
-      "demandMW": 51553.98,
-      "genTelemMW": 51932.21969,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:00:20.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52119.90215,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:05:18.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52425.72998,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:10:17.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52582.34433,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:15:16.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52590.56243,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:20:18.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52806.62462,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:25:17.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52774.36343,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:30:18.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52765.31212,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:35:16.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52918.20953,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:40:18.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52917.7498,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:45:17.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52675.90091,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:50:18.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52580.60572,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T14:55:19.000Z",
-      "demandMW": 52358.77,
-      "genTelemMW": 52593.60824,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:00:20.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52618.80347,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:05:18.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52765.18164,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:10:20.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52717.6602,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:15:17.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52832.37125,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:20:19.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52790.74652,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:25:17.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52729.28297,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:30:17.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52842.44615,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:35:18.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52649.36304,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:40:17.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52735.94886,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:45:17.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52801.31591,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:50:18.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52639.26081,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T15:55:16.000Z",
-      "demandMW": 52429.16,
-      "genTelemMW": 52461.41655,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:00:19.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52363.1542,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:05:18.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52388.15158,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:10:21.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52454.81461,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:15:17.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52392.65737,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:20:17.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52290.55422,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:25:16.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52467.3063,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:30:17.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52356.44752,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:35:17.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52390.94404,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:40:18.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52219.13804,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:45:16.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52285.91734,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:50:18.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52162.74164,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T16:55:18.000Z",
-      "demandMW": 51685.28,
-      "genTelemMW": 52158.39961,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:00:20.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 52060.66647,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:05:26.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51861.86032,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:10:18.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51919.78531,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:15:18.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51770.54307,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:20:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51888.21179,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:25:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51828.68819,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:30:19.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51666.57046,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:35:16.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51481.17288,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:40:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51277.86244,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:45:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51334.05463,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:50:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51018.30999,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T17:55:17.000Z",
-      "demandMW": 50829.52,
-      "genTelemMW": 51098.35617,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:00:20.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 51260.80296,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:05:18.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 51150.36939,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:10:18.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 51252.23279,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:15:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 51189.12887,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:20:20.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 51196.0252,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:25:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50917.71931,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:30:18.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50916.15644,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:35:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50903.06137,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:40:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50806.15902,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:45:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50537.89186,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:50:17.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50303.11055,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T18:55:18.000Z",
-      "demandMW": 50183.37,
-      "genTelemMW": 50209.51506,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:00:20.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50306.82999,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:05:18.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50168.42232,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:10:18.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50172.66923,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:15:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50196.6606,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:20:18.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50115.40224,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:25:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 50044.66326,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:30:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49757.23001,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:35:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49552.01819,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:40:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49624.67447,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:45:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49616.84098,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:50:17.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49771.66767,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T19:55:18.000Z",
-      "demandMW": 49717.27,
-      "genTelemMW": 49551.70237,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:00:22.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49659.09109,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:05:18.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49631.84403,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:10:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49685.42793,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:15:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49724.80309,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:20:18.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49460.08483,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:25:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49526.47951,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:30:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49407.57554,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:35:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49372.05461,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:40:16.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49431.46768,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:45:16.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49500.54621,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:50:18.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49483.79038,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T20:55:17.000Z",
-      "demandMW": 49495.41,
-      "genTelemMW": 49478.9403,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:00:19.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49639.7147,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:05:18.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49556.21706,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:10:16.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49493.93271,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:15:17.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49603.67253,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:20:16.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49516.79781,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:25:16.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49640.56445,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:30:18.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49715.5645,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:35:17.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49709.67016,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:40:19.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49697.19353,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:45:17.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49821.73026,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:50:17.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49865.23263,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T21:55:18.000Z",
-      "demandMW": 49506.67,
-      "genTelemMW": 49917.42568,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:00:20.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49635.19842,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:05:19.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49648.38002,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:10:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49662.96949,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:15:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49539.56611,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:20:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49673.07629,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:25:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49683.20632,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:30:18.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49773.51878,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:35:16.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49757.0515,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:40:18.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49630.1939,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:45:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49971.99597,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:50:18.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 49955.51467,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T22:55:17.000Z",
-      "demandMW": 49780.53,
-      "genTelemMW": 50148.45482,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:00:20.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 50326.19762,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:05:19.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 50454.9,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:10:19.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 50406.94512,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:15:18.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 50553.80799,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:20:18.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 50897.73028,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:25:18.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51084.53394,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:30:19.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51170.45207,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:35:25.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51241.14897,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:40:19.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51726.67638,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:45:18.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51750.01996,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:50:18.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 51879.75362,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-20T23:55:20.000Z",
-      "demandMW": 51196.7,
-      "genTelemMW": 52094.07591,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:00:29.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52183.45502,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:05:22.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52287.61626,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:10:20.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52270.30212,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:15:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52145.31943,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:20:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52279.39448,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:25:24.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52356.32428,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:30:19.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52452.48133,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:35:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52474.38139,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:40:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52670.44714,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:45:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52468.17553,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:50:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52445.76976,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T00:55:18.000Z",
-      "demandMW": 52415.64,
-      "genTelemMW": 52530.95057,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:00:20.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 52350.29139,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:05:26.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 52282.4552,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:10:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 52019.21025,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:15:19.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 52008.53529,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:20:21.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51890.63703,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:25:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51978.85587,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:30:25.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51886.83304,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:35:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51902.0001,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:40:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 52032.79655,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:45:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51998.14856,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:50:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51883.05061,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T01:55:18.000Z",
-      "demandMW": 52099.77,
-      "genTelemMW": 51766.35448,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:00:21.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51735.40576,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:05:20.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51592.25627,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:10:18.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51465.09204,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:15:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51613.27079,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:20:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51651.36589,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:25:18.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51573.0254,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:30:20.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51463.65625,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:35:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51496.55782,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:40:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51421.77674,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:45:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51371.96364,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:50:19.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51455.08954,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T02:55:20.000Z",
-      "demandMW": 51678.73,
-      "genTelemMW": 51033.26844,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:00:24.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 51076.22263,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:05:19.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 51238.73884,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:10:18.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 51118.69508,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:15:17.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 51143.55295,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:20:17.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 51169.5388,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:25:17.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50942.45809,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:30:18.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50902.82087,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:35:18.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50796.70365,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:40:18.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50664.60167,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:45:18.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50498.60599,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:50:17.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50292.31803,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T03:55:17.000Z",
-      "demandMW": 50971.49,
-      "genTelemMW": 50089.30796,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:00:19.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 50053.00187,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:05:19.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 50096.82385,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:10:20.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49880.71306,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:15:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49521.02765,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:20:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49752.82177,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:25:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49547.8141,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:30:18.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49552.14014,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:35:18.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49339.92037,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:40:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49008.18182,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:45:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 49023.96778,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:50:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 48918.60406,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T04:55:17.000Z",
-      "demandMW": 49615.41,
-      "genTelemMW": 48621.23121,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:00:21.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48518.19493,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:05:18.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48671.50955,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:10:18.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48418.33838,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:15:18.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48232.16498,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:20:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48254.15287,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:25:18.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 48059.36914,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:30:18.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47670.93162,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:35:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47596.05058,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:40:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47294.86403,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:45:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47194.21276,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:50:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47178.1756,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
-    {
-      "ts": "2026-12-21T05:55:17.000Z",
-      "demandMW": 48004.81,
-      "genTelemMW": 47029.11124,
-      "availHASLMW": null,
-      "headroomMW": null,
-      "headroomPct": null
-    },
     {
       "ts": "2026-12-21T06:00:21.000Z",
       "demandMW": 46467.02,
@@ -4650,6 +2338,2382 @@
       "ts": "2026-12-22T05:55:18.000Z",
       "demandMW": 48386.51,
       "genTelemMW": 47385.77203,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:00:22.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 47203.2568,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:05:20.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46944.7067,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:10:21.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46624.43333,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:15:20.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46447.21409,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:20:20.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46404.42019,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:25:19.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46409.4796,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:30:20.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46102.70884,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:35:20.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46032.52448,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:40:22.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 46013.70455,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:45:22.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 45902.10038,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:50:19.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 45845.27257,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T06:55:21.000Z",
+      "demandMW": 46468.64,
+      "genTelemMW": 45551.54807,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:00:21.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45556.91347,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:05:19.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45378.84489,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:10:20.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45377.89144,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:15:17.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45300.0514,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:20:17.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45034.30257,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:25:17.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 45005.09033,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:30:19.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44948.00341,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:35:18.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44867.89343,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:40:18.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44826.3041,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:45:18.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44705.04683,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:50:18.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44738.98404,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T07:55:18.000Z",
+      "demandMW": 45208.38,
+      "genTelemMW": 44642.3902,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:00:22.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44631.99282,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:05:20.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44609.52389,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:10:22.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44328.09644,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:15:19.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44345.53236,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:20:17.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44157.51895,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:25:19.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44167.63689,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:30:18.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44182.87697,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:35:18.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44176.31181,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:40:18.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44133.2223,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:45:18.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44136.86812,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:50:18.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 44091.14949,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T08:55:17.000Z",
+      "demandMW": 44432.2,
+      "genTelemMW": 43924.53042,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:00:20.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43863.75442,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:05:18.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43880.24206,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:10:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43833.42964,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:15:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43828.28803,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:20:18.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43790.33935,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:25:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43744.3751,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:30:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43573.13846,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:35:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43572.47385,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:40:19.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43724.26608,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:45:19.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43722.71019,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:50:17.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43701.79137,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T09:55:20.000Z",
+      "demandMW": 43957.08,
+      "genTelemMW": 43767.20288,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:00:23.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 43868.13648,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:05:21.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44054.46102,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:10:22.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44131.67092,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:15:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44050.42257,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:20:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44050.96831,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:25:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44080.51078,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:30:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 43947.75051,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:35:18.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44090.12737,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:38:00.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44131.44871,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:40:18.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44137.07398,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:45:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44156.60245,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:50:20.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44178.58016,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T10:55:19.000Z",
+      "demandMW": 44306.53,
+      "genTelemMW": 44273.75124,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:00:20.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44347.52355,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:05:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44571.79376,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:10:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44581.78735,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:15:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44839.5494,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:20:17.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44852.14967,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:25:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 44987.49801,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:30:17.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45078.23903,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:35:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45278.96381,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:40:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45235.273,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:45:17.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45320.94377,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:50:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45539.15925,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T11:55:18.000Z",
+      "demandMW": 45257.69,
+      "genTelemMW": 45700.41982,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:00:20.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 45830.14527,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:05:19.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46194.68805,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:10:19.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46383.00683,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:15:20.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46448.09743,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:20:17.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46585.68843,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:25:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46776.81686,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:30:19.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 46823.35284,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:35:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 47041.62498,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:40:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 47178.98448,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:45:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 47295.78635,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:50:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 47374.16227,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T12:55:18.000Z",
+      "demandMW": 47053.37,
+      "genTelemMW": 47469.19395,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:00:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 47843.32624,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:05:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48022.07332,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:10:18.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48266.05417,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:15:18.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48337.02262,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:20:18.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48331.08818,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:22:28.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48388.36809,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:25:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48342.19198,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:30:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48242.83652,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:35:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48397.37942,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:40:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48411.03048,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:45:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48478.32347,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:50:18.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48603.86239,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T13:55:19.000Z",
+      "demandMW": 48567.16,
+      "genTelemMW": 48706.55731,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:00:22.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 48815.22335,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:05:20.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 48962.54268,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:10:19.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49011.24425,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:15:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49025.06709,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:20:20.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49182.47155,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:25:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49348.74302,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:30:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49464.59013,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:35:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49509.83921,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:40:19.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49682.79362,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:45:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49840.68558,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:50:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49832.47735,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T14:55:18.000Z",
+      "demandMW": 49599.92,
+      "genTelemMW": 49869.60839,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:00:21.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50054.61487,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:03:49.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50107.52382,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:05:19.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50155.80187,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:10:20.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50349.31993,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:12:49.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50370.19242,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:15:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50459.43445,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:20:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50495.65521,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:25:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50486.31989,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:30:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50591.66559,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:35:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50644.30151,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:40:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50633.42258,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:45:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50618.94843,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:50:17.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50663.68976,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T15:55:18.000Z",
+      "demandMW": 50678.49,
+      "genTelemMW": 50640.61241,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:00:21.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 50923.63169,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:05:21.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 50918.23559,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:10:20.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 50951.04695,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:15:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51042.80765,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:20:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51030.22809,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:25:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51230.10137,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:30:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51434.8108,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:35:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51568.05165,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:40:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51677.50804,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:45:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51805.86092,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:50:19.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51643.57073,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T16:55:18.000Z",
+      "demandMW": 51389.88,
+      "genTelemMW": 51490.86489,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:00:20.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51289.00649,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:05:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51396.46731,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:10:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51560.78601,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:15:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51681.30983,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:20:20.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51765.82158,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:25:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51817.92533,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:30:19.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51834.61476,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:35:19.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51928.50869,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:40:23.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51773.70888,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:45:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51972.4517,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:50:18.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51923.09976,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T17:55:21.000Z",
+      "demandMW": 51804.93,
+      "genTelemMW": 51870.9552,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:00:24.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52056.28978,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:05:19.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52091.57451,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:10:19.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52164.9467,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:15:19.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 51965.37186,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:20:19.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52221.82299,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:25:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52192.58945,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:30:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52332.61704,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:35:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52443.97463,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:40:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52520.62454,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:45:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52599.09113,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:50:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52860.48869,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:55:18.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52854.48634,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T18:57:34.000Z",
+      "demandMW": 52068.2,
+      "genTelemMW": 52679.26035,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:00:21.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52635.37093,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:02:46.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52787.68759,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:05:19.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52797.904,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:10:17.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52867.18919,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:15:17.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52863.85104,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:17:47.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52818.60779,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:20:17.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52968.46799,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:22:29.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52939.49017,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:25:18.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52988.74226,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:28:07.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52710.61991,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:30:19.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52741.47363,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:35:18.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52752.33671,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:40:18.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52583.20502,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:45:18.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52550.78464,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:50:19.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 52984.99469,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T19:55:18.000Z",
+      "demandMW": 52153.81,
+      "genTelemMW": 53076.04326,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:00:20.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52915.63844,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:05:18.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 53099.53041,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:10:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52972.4859,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:15:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52840.39145,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:20:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52758.80652,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:25:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52831.40552,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:30:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52666.18356,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:35:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52524.90413,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:40:18.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52514.29983,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:45:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52485.73919,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:50:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52549.71817,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T20:55:17.000Z",
+      "demandMW": 52539.33,
+      "genTelemMW": 52619.99332,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:00:20.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52453.87361,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:05:18.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52492.52921,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:10:18.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52418.97946,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:15:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52531.40377,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:20:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52556.87599,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:25:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52617.97733,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:30:19.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52507.02545,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:35:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52580.62309,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:40:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52673.98358,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:45:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52506.0705,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:50:17.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52716.0162,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T21:55:18.000Z",
+      "demandMW": 52587.92,
+      "genTelemMW": 52867.10369,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:00:20.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52898.2965,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:05:20.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52741.96574,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:10:18.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52717.13989,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:15:18.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52689.67062,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:20:18.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52816.2422,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:25:18.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52808.51027,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:30:17.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52705.67658,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:35:17.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52952.7051,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:40:17.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52930.57941,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:45:17.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52904.79394,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:50:18.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 52975.30168,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T22:55:19.000Z",
+      "demandMW": 52847.17,
+      "genTelemMW": 53016.42608,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:00:22.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53003.67773,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:05:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53109.36947,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:10:21.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53260.82519,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:15:18.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 52986.6249,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:20:17.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 52835.25359,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:25:18.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 52992.16535,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:30:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53086.04338,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:35:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53296.04612,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:40:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53280.87701,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:45:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 53851.12109,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:50:19.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 54022.27474,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-22T23:55:25.000Z",
+      "demandMW": 53478.4,
+      "genTelemMW": 54144.40395,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:00:23.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54350.83147,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:05:20.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54327.97547,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:10:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54467.1951,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:15:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54499.57118,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:20:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54383.81682,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:25:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54334.35795,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:30:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54405.81076,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:35:19.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54207.90876,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:40:22.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54275.45963,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:45:22.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54377.00005,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:50:23.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54347.9785,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T00:55:22.000Z",
+      "demandMW": 54540.41,
+      "genTelemMW": 54130.42316,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:00:24.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 54154.97012,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:05:24.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53825.94535,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:10:23.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53904.85302,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:15:23.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 54060.96918,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:20:24.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 54087.03779,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:25:24.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53846.50502,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:30:18.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53848.4302,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:35:18.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53725.65949,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:40:18.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53806.83667,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:45:18.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53814.82872,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:50:17.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53743.84116,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T01:55:18.000Z",
+      "demandMW": 54139.29,
+      "genTelemMW": 53719.34022,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:00:19.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53756.92651,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:05:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53808.42232,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:10:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53866.99828,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:15:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53726.71785,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:20:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53645.68158,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:25:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53583.65021,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:30:20.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53633.41515,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:35:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53535.72078,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:40:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53332.84919,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:45:19.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53274.73191,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:50:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53412.16892,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T02:55:18.000Z",
+      "demandMW": 53854.95,
+      "genTelemMW": 53425.01213,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:00:20.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 53251.1003,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:05:19.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 53278.13213,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:10:18.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52961.19981,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:15:20.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52953.66988,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:20:18.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52872.886,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:25:18.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52700.11667,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:30:20.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52684.79446,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:35:18.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52493.68485,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:40:19.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52391.50677,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:45:19.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52357.69268,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:50:18.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52247.29141,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T03:55:19.000Z",
+      "demandMW": 52939.82,
+      "genTelemMW": 52072.69379,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:00:22.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 52023.60738,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:05:26.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51891.41002,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:10:23.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51812.94793,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:15:23.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51750.42218,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:20:21.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51540.55044,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:25:20.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51450.42682,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:30:20.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51245.79449,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:35:19.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 51230.8945,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:40:18.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 50964.87146,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:45:19.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 50845.73503,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:50:18.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 50710.25934,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T04:55:18.000Z",
+      "demandMW": 51485.89,
+      "genTelemMW": 50672.14333,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:00:20.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 50424.85533,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:05:19.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 50282.01097,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:10:19.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49987.8272,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:15:20.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49831.41411,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:20:18.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49646.61309,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:25:18.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49347.34096,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:30:20.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49360.65087,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:35:19.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49312.62139,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:40:18.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 49195.94539,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:45:18.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 48914.63993,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:50:19.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 48847.71026,
+      "availHASLMW": null,
+      "headroomMW": null,
+      "headroomPct": null
+    },
+    {
+      "ts": "2026-12-23T05:55:18.000Z",
+      "demandMW": 49570.62,
+      "genTelemMW": 48578.09186,
       "availHASLMW": null,
       "headroomMW": null,
       "headroomPct": null
