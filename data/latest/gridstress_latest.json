@@ -1,25 +1,25 @@
 {
-  "ts": "2026-12-27T22:12:50.928Z",
-  "gridStress": "Watch",
+  "ts": "2026-12-28T02:08:41.009Z",
+  "gridStress": "Normal",
   "priceStatus": "Normal",
   "loadWatch": false,
   "loadStressed": false,
-  "outageHigh": true,
+  "outageHigh": false,
   "lambdaWatch": false,
   "lambdaStressed": false,
   "headroomLow": false,
-  "latestLambda": 8.98648,
-  "latestPrice": 9.01,
+  "latestLambda": 24.73642,
+  "latestPrice": 22.61,
   "priceP75": 19.91,
-  "priceP95": 32.04,
+  "priceP95": 30.23,
   "notes": [
-    "Latest real-time price is $9/MWh.",
+    "Latest real-time price is $23/MWh.",
     "Price status rules: Elevated if above max(75th percentile, $150); Spike if above max(95th percentile, $300) or above $500.",
-    "System Lambda is 9.",
+    "System Lambda is 25.",
     "Lambda rules: Watch at ≥300; Stressed at ≥500.",
     "Latest actual demand is 49127 MW (hour ending Dec 27, 12:00 AM CST). ERCOT publishes actual demand once a day, so this can be up to a day old.",
     "Demand rules: Watch above the 90th percentile; Stressed above the 95th percentile (based on the last 7 days).",
-    "Outages right now are 15299 MW.",
+    "Outages right now are 15109 MW.",
     "Outage rule: “Unusually high” if above the 90th percentile (last 7 days).",
     "Supply headroom isn't used right now because ERCOT isn't publishing available-capacity data.",
     "This is a conservative indicator meant to answer: “Are conditions getting tight?” It is not an emergency alert system."
@@ -31,6 +31,6 @@
   "latestHeadroomMW": null,
   "latestHeadroomPct": null,
   "latestDemandMW": 49127.17,
-  "latestOutagesMW": 15299,
-  "latestOutagesTs": "2026-12-27T23:00:00.000Z"
+  "latestOutagesMW": 15109,
+  "latestOutagesTs": "2026-12-28T03:00:00.000Z"
 }
